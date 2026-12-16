@@ -1,0 +1,480 @@
+=== 2026-12-14 14:04:36 part=main smoke=False
+{"python": "3.11.16", "torch": "2.8.0+cu128", "cuda": "12.8", "cudnn": 91002, "numpy": "2.4.6", "pandas": "3.1.2", "sklearn": "1.6.1", "shap": "0.51.0", "os": "Linux-5.14.0-427.13.1.el9_4.x86_64-x86_64-with-glibc2.34", "scipy": "1.17.1", "gpu": "NVIDIA H100 80GB HBM3", "gpu_mem_gb": 79.2, "n_gpu": 1, "cpu": "Intel(R) Xeon(R) Platinum 8470", "cpu_threads": 104, "ram_gb": 1007.1}
+data folder: data/ServerMachineDataset
+### machine-1-1
+  train (28479, 38) test (28479, 38) anomalous points 2694 windows 28380 anomalous windows 3486 segments 8
+    xtimead epoch 1/40 loss 0.233183 (13s)
+    xtimead epoch 11/40 loss 0.012885 (142s)
+    xtimead epoch 21/40 loss 0.003628 (273s)
+    xtimead epoch 31/40 loss 0.000768 (402s)
+    xtimead epoch 40/40 loss 0.000276 (518s)
+  [X-TimeAD] P=77.94 R=86.43 F1=81.96 AUC=97.59 AP=84.00 | point F1=70.19 AUC=96.25
+  [Isolation Forest] P=29.60 R=79.63 F1=43.16 AUC=81.58 AP=44.95 | point F1=37.79 AUC=81.47
+  [PCA] P=95.55 R=63.45 F1=76.26 AUC=95.05 AP=83.72 | point F1=68.76 AUC=93.95
+    lstm epoch 1/20 loss 0.298708 (6s)
+    lstm epoch 11/20 loss 0.178529 (64s)
+    lstm epoch 20/20 loss 0.172140 (116s)
+  [LSTM-AE] P=66.51 R=90.36 F1=76.62 AUC=96.55 AP=79.63 | point F1=69.48 AUC=95.76
+  [USAD] P=28.12 R=70.63 F1=40.22 AUC=81.65 AP=44.01 | point F1=34.36 AUC=79.53
+  expl: SHAP=65.6/82.8 IG=65.4/84.1 GradxInput=64.3/82.1 RecError=66.9/80.8 Random=29.9/-2.4  (HitRate@100 / deletion@3)
+  machine-1-1 done in 14.8 min (total 14.8 min)
+### machine-1-2
+  train (23694, 38) test (23694, 38) anomalous points 542 windows 23595 anomalous windows 1532 segments 10
+    xtimead epoch 1/40 loss 0.463244 (11s)
+    xtimead epoch 11/40 loss 0.048274 (121s)
+    xtimead epoch 21/40 loss 0.020127 (224s)
+    xtimead epoch 31/40 loss 0.006833 (328s)
+    xtimead epoch 40/40 loss 0.001605 (421s)
+  [X-TimeAD] P=62.60 R=68.73 F1=65.53 AUC=95.96 AP=63.77 | point F1=40.60 AUC=94.13
+  [Isolation Forest] P=37.66 R=53.26 F1=44.12 AUC=84.31 AP=43.30 | point F1=18.38 AUC=84.86
+  [PCA] P=50.39 R=42.23 F1=45.95 AUC=80.90 AP=30.23 | point F1=32.77 AUC=81.02
+    lstm epoch 1/20 loss 0.731140 (5s)
+    lstm epoch 11/20 loss 0.628333 (53s)
+    lstm epoch 20/20 loss 0.601310 (98s)
+  [LSTM-AE] P=60.16 R=63.97 F1=62.01 AUC=92.92 AP=62.52 | point F1=32.98 AUC=90.09
+  [USAD] P=70.61 R=50.98 F1=59.21 AUC=90.79 AP=63.29 | point F1=29.63 AUC=92.08
+  expl: SHAP=53.7/27.5 IG=59.8/37.2 GradxInput=60.1/29.5 RecError=59.7/65.2 Random=20.9/-215.5  (HitRate@100 / deletion@3)
+  machine-1-2 done in 13.0 min (total 27.8 min)
+### machine-1-3
+  train (23702, 38) test (23703, 38) anomalous points 817 windows 23604 anomalous windows 2005 segments 11
+    xtimead epoch 1/40 loss 0.446372 (8s)
+    xtimead epoch 11/40 loss 0.092993 (107s)
+    xtimead epoch 21/40 loss 0.023702 (206s)
+    xtimead epoch 31/40 loss 0.004687 (303s)
+    xtimead epoch 40/40 loss 0.001215 (390s)
+  [X-TimeAD] P=31.25 R=38.65 F1=34.56 AUC=70.47 AP=24.24 | point F1=22.89 AUC=68.33
+  [Isolation Forest] P=50.62 R=77.46 F1=61.23 AUC=87.91 AP=55.14 | point F1=37.59 AUC=83.11
+  [PCA] P=56.80 R=81.50 F1=66.94 AUC=91.02 AP=48.94 | point F1=38.40 AUC=84.65
+    lstm epoch 1/20 loss 0.502216 (5s)
+    lstm epoch 11/20 loss 0.361515 (50s)
+    lstm epoch 20/20 loss 0.291429 (85s)
+  [LSTM-AE] P=13.33 R=89.03 F1=23.19 AUC=66.00 AP=18.95 | point F1=10.34 AUC=63.07
+  [USAD] P=23.81 R=43.09 F1=30.67 AUC=69.00 AP=20.66 | point F1=13.80 AUC=61.23
+  expl: SHAP=40.0/-233.1 IG=57.8/-2650.0 GradxInput=58.6/-2394.1 RecError=51.3/-2219.4 Random=34.3/-603.8  (HitRate@100 / deletion@3)
+  machine-1-3 done in 10.8 min (total 38.6 min)
+### machine-1-4
+  train (23706, 38) test (23707, 38) anomalous points 720 windows 23608 anomalous windows 1908 segments 12
+    xtimead epoch 1/40 loss 0.435910 (7s)
+    xtimead epoch 11/40 loss 0.096235 (96s)
+    xtimead epoch 21/40 loss 0.029185 (192s)
+    xtimead epoch 31/40 loss 0.008119 (287s)
+    xtimead epoch 40/40 loss 0.002138 (376s)
+  [X-TimeAD] P=36.63 R=40.36 F1=38.40 AUC=75.87 AP=32.59 | point F1=24.33 AUC=74.78
+  [Isolation Forest] P=48.40 R=50.79 F1=49.57 AUC=88.39 AP=47.96 | point F1=25.97 AUC=82.50
+  [PCA] P=53.09 R=74.74 F1=62.08 AUC=94.32 AP=51.78 | point F1=35.85 AUC=92.13
+    lstm epoch 1/20 loss 0.496659 (5s)
+    lstm epoch 11/20 loss 0.360054 (53s)
+    lstm epoch 20/20 loss 0.309079 (95s)
+  [LSTM-AE] P=24.68 R=21.07 F1=22.73 AUC=64.29 AP=23.29 | point F1=10.00 AUC=60.27
+  [USAD] P=39.05 R=16.46 F1=23.16 AUC=50.99 AP=15.39 | point F1=8.40 AUC=46.91
+  expl: SHAP=50.0/-190.0 IG=50.0/-434.8 GradxInput=51.2/-501.0 RecError=51.8/-258.7 Random=33.4/-179.0  (HitRate@100 / deletion@3)
+  machine-1-4 done in 10.5 min (total 49.0 min)
+### machine-1-5
+  train (23705, 38) test (23706, 38) anomalous points 100 windows 23607 anomalous windows 793 segments 7
+    xtimead epoch 1/40 loss 0.276178 (9s)
+    xtimead epoch 11/40 loss 0.020123 (104s)
+    xtimead epoch 21/40 loss 0.007876 (201s)
+    xtimead epoch 31/40 loss 0.002575 (293s)
+    xtimead epoch 40/40 loss 0.000738 (380s)
+  [X-TimeAD] P=97.32 R=54.98 F1=70.27 AUC=95.70 AP=71.25 | point F1=16.85 AUC=92.07
+  [Isolation Forest] P=24.24 R=78.94 F1=37.09 AUC=92.18 AP=30.35 | point F1=12.00 AUC=89.76
+  [PCA] P=96.89 R=54.98 F1=70.15 AUC=94.56 AP=66.47 | point F1=16.73 AUC=90.67
+    lstm epoch 1/20 loss 0.511724 (5s)
+    lstm epoch 11/20 loss 0.420651 (53s)
+    lstm epoch 20/20 loss 0.414868 (93s)
+  [LSTM-AE] P=97.32 R=54.85 F1=70.16 AUC=96.04 AP=69.62 | point F1=16.85 AUC=91.82
+  [USAD] P=85.25 R=66.33 F1=74.61 AUC=92.50 AP=69.61 | point F1=17.99 AUC=90.66
+  expl: SHAP=83.1/96.3 IG=83.7/96.3 GradxInput=82.1/96.3 RecError=63.7/96.2 Random=31.0/7.9  (HitRate@100 / deletion@3)
+  machine-1-5 done in 10.8 min (total 59.9 min)
+### machine-1-6
+  train (23688, 38) test (23689, 38) anomalous points 3708 windows 23590 anomalous windows 6678 segments 30
+    xtimead epoch 1/40 loss 0.353210 (9s)
+    xtimead epoch 11/40 loss 0.038420 (113s)
+    xtimead epoch 21/40 loss 0.017456 (219s)
+    xtimead epoch 31/40 loss 0.005602 (326s)
+    xtimead epoch 40/40 loss 0.001306 (426s)
+  [X-TimeAD] P=95.92 R=53.82 F1=68.95 AUC=78.58 AP=74.37 | point F1=91.25 AUC=94.77
+  [Isolation Forest] P=55.40 R=84.14 F1=66.81 AUC=84.37 AP=67.62 | point F1=51.37 AUC=84.04
+  [PCA] P=76.17 R=68.79 F1=72.30 AUC=86.89 AP=81.00 | point F1=87.45 AUC=95.46
+    lstm epoch 1/20 loss 0.496168 (6s)
+    lstm epoch 11/20 loss 0.360202 (60s)
+    lstm epoch 20/20 loss 0.339665 (107s)
+  [LSTM-AE] P=89.35 R=57.43 F1=69.92 AUC=81.67 AP=78.33 | point F1=88.83 AUC=95.56
+  [USAD] P=92.08 R=48.25 F1=63.32 AUC=72.97 AP=69.02 | point F1=88.29 AUC=90.46
+  expl: SHAP=66.8/95.3 IG=67.0/95.3 GradxInput=55.0/89.3 RecError=58.8/86.0 Random=31.6/6.3  (HitRate@100 / deletion@3)
+  machine-1-6 done in 11.5 min (total 71.4 min)
+### machine-1-7
+  train (23697, 38) test (23697, 38) anomalous points 2398 windows 23598 anomalous windows 3677 segments 13
+    xtimead epoch 1/40 loss 0.472316 (9s)
+    xtimead epoch 11/40 loss 0.083944 (108s)
+    xtimead epoch 21/40 loss 0.019342 (211s)
+    xtimead epoch 31/40 loss 0.003936 (311s)
+    xtimead epoch 40/40 loss 0.001263 (396s)
+  [X-TimeAD] P=91.28 R=67.77 F1=77.79 AUC=94.36 AP=80.30 | point F1=64.86 AUC=91.38
+  [Isolation Forest] P=62.01 R=51.24 F1=56.11 AUC=79.85 AP=57.15 | point F1=37.40 AUC=72.53
+  [PCA] P=62.85 R=90.43 F1=74.16 AUC=91.97 AP=68.38 | point F1=55.92 AUC=86.92
+    lstm epoch 1/20 loss 0.535846 (6s)
+    lstm epoch 11/20 loss 0.383991 (54s)
+    lstm epoch 20/20 loss 0.363916 (94s)
+  [LSTM-AE] P=77.01 R=67.69 F1=72.05 AUC=94.69 AP=83.24 | point F1=65.30 AUC=92.69
+  [USAD] P=19.14 R=69.24 F1=29.99 AUC=57.14 AP=22.74 | point F1=21.05 AUC=56.09
+  expl: SHAP=68.2/-459.3 IG=74.0/-416.8 GradxInput=72.6/-561.3 RecError=66.9/-915.5 Random=33.8/-343.9  (HitRate@100 / deletion@3)
+  machine-1-7 done in 12.5 min (total 83.9 min)
+### machine-1-8
+  train (23698, 38) test (23699, 38) anomalous points 763 windows 23600 anomalous windows 2691 segments 20
+    xtimead epoch 1/40 loss 0.270401 (8s)
+    xtimead epoch 11/40 loss 0.011314 (103s)
+    xtimead epoch 21/40 loss 0.002591 (202s)
+    xtimead epoch 31/40 loss 0.000725 (300s)
+    xtimead epoch 40/40 loss 0.000334 (384s)
+  [X-TimeAD] P=28.95 R=48.42 F1=36.23 AUC=69.91 AP=37.15 | point F1=33.47 AUC=65.13
+  [Isolation Forest] P=29.95 R=53.21 F1=38.33 AUC=76.57 AP=33.89 | point F1=26.45 AUC=82.94
+  [PCA] P=53.01 R=52.03 F1=52.51 AUC=80.86 AP=48.34 | point F1=30.07 AUC=80.99
+    lstm epoch 1/20 loss 0.416134 (5s)
+    lstm epoch 11/20 loss 0.261771 (47s)
+    lstm epoch 20/20 loss 0.253812 (85s)
+  [LSTM-AE] P=84.26 R=22.07 F1=34.98 AUC=73.70 AP=36.49 | point F1=36.58 AUC=73.89
+  [USAD] P=14.62 R=43.03 F1=21.82 AUC=48.34 AP=20.31 | point F1=19.02 AUC=65.36
+  expl: SHAP=35.8/-2316.2 IG=35.5/-2684.0 GradxInput=42.3/-1386.5 RecError=44.3/-250.3 Random=17.9/-1000.8  (HitRate@100 / deletion@3)
+  machine-1-8 done in 11.9 min (total 95.8 min)
+### machine-2-1
+  train (23693, 38) test (23694, 38) anomalous points 1170 windows 23595 anomalous windows 2457 segments 13
+    xtimead epoch 1/40 loss 0.377047 (8s)
+    xtimead epoch 11/40 loss 0.042497 (101s)
+    xtimead epoch 21/40 loss 0.014433 (198s)
+    xtimead epoch 31/40 loss 0.003689 (295s)
+    xtimead epoch 40/40 loss 0.000845 (383s)
+  [X-TimeAD] P=55.79 R=66.42 F1=60.65 AUC=90.28 AP=68.31 | point F1=44.19 AUC=85.02
+  [Isolation Forest] P=48.36 R=52.18 F1=50.20 AUC=83.14 AP=49.58 | point F1=37.55 AUC=80.91
+  [PCA] P=64.01 R=54.58 F1=58.92 AUC=84.56 AP=56.50 | point F1=24.20 AUC=75.08
+    lstm epoch 1/20 loss 0.573519 (5s)
+    lstm epoch 11/20 loss 0.487343 (52s)
+    lstm epoch 20/20 loss 0.475550 (89s)
+  [LSTM-AE] P=95.49 R=49.17 F1=64.91 AUC=87.59 AP=69.76 | point F1=40.17 AUC=82.61
+  [USAD] P=48.81 R=39.11 F1=43.43 AUC=71.84 AP=39.99 | point F1=45.08 AUC=80.67
+  expl: SHAP=52.4/-800.2 IG=47.6/-861.8 GradxInput=44.6/-1093.1 RecError=48.0/-627.2 Random=21.1/-368.4  (HitRate@100 / deletion@3)
+  machine-2-1 done in 12.6 min (total 108.4 min)
+### machine-2-2
+  train (23699, 38) test (23700, 38) anomalous points 2833 windows 23601 anomalous windows 3922 segments 11
+    xtimead epoch 1/40 loss 0.306121 (9s)
+    xtimead epoch 11/40 loss 0.020194 (104s)
+    xtimead epoch 21/40 loss 0.003294 (202s)
+    xtimead epoch 31/40 loss 0.000534 (297s)
+    xtimead epoch 40/40 loss 0.000282 (384s)
+  [X-TimeAD] P=49.62 R=82.74 F1=62.03 AUC=89.07 AP=53.56 | point F1=46.41 AUC=81.99
+  [Isolation Forest] P=31.48 R=77.64 F1=44.80 AUC=76.86 AP=37.20 | point F1=33.13 AUC=72.56
+  [PCA] P=54.97 R=84.65 F1=66.65 AUC=88.49 AP=56.32 | point F1=50.47 AUC=81.74
+    lstm epoch 1/20 loss 0.583169 (5s)
+    lstm epoch 11/20 loss 0.502509 (53s)
+    lstm epoch 20/20 loss 0.490919 (93s)
+  [LSTM-AE] P=61.75 R=70.73 F1=65.94 AUC=90.67 AP=57.57 | point F1=49.71 AUC=84.21
+  [USAD] P=36.79 R=83.66 F1=51.11 AUC=82.06 AP=42.91 | point F1=43.04 AUC=81.51
+  expl: SHAP=62.6/-14.8 IG=61.7/-247.2 GradxInput=67.0/-543.8 RecError=61.8/-39.3 Random=17.5/-562.0  (HitRate@100 / deletion@3)
+  machine-2-2 done in 12.5 min (total 120.8 min)
+### machine-2-3
+  train (23688, 38) test (23689, 38) anomalous points 269 windows 23590 anomalous windows 1259 segments 10
+    xtimead epoch 1/40 loss 0.486369 (9s)
+    xtimead epoch 11/40 loss 0.099708 (103s)
+    xtimead epoch 21/40 loss 0.021696 (200s)
+    xtimead epoch 31/40 loss 0.004667 (299s)
+    xtimead epoch 40/40 loss 0.001372 (390s)
+  [X-TimeAD] P=82.36 R=80.46 F1=81.40 AUC=97.06 AP=86.46 | point F1=29.79 AUC=93.06
+  [Isolation Forest] P=71.45 R=44.32 F1=54.71 AUC=81.40 AP=48.72 | point F1=41.33 AUC=91.69
+  [PCA] P=80.15 R=77.60 F1=78.85 AUC=94.87 AP=75.03 | point F1=28.13 AUC=91.48
+    lstm epoch 1/20 loss 0.585786 (5s)
+    lstm epoch 11/20 loss 0.437028 (62s)
+    lstm epoch 20/20 loss 0.372752 (110s)
+  [LSTM-AE] P=87.39 R=30.26 F1=44.96 AUC=91.61 AP=50.65 | point F1=17.77 AUC=88.33
+  [USAD] P=65.46 R=41.70 F1=50.95 AUC=71.26 AP=48.01 | point F1=42.82 AUC=84.47
+  expl: SHAP=71.7/-1121.2 IG=76.8/-1135.6 GradxInput=82.6/-944.9 RecError=75.8/-443.7 Random=30.6/-398.7  (HitRate@100 / deletion@3)
+  machine-2-3 done in 12.5 min (total 133.4 min)
+### machine-2-4
+  train (23689, 38) test (23689, 38) anomalous points 1694 windows 23590 anomalous windows 3674 segments 20
+    xtimead epoch 1/40 loss 0.291230 (10s)
+    xtimead epoch 11/40 loss 0.035510 (117s)
+    xtimead epoch 21/40 loss 0.008867 (226s)
+    xtimead epoch 31/40 loss 0.002111 (332s)
+    xtimead epoch 40/40 loss 0.000686 (418s)
+  [X-TimeAD] P=26.53 R=64.43 F1=37.59 AUC=69.32 AP=36.25 | point F1=36.18 AUC=72.48
+  [Isolation Forest] P=53.66 R=88.49 F1=66.80 AUC=91.15 AP=61.82 | point F1=62.26 AUC=91.81
+  [PCA] P=100.00 R=50.00 F1=66.67 AUC=90.12 AP=74.05 | point F1=47.81 AUC=85.15
+    lstm epoch 1/20 loss 0.417555 (5s)
+    lstm epoch 11/20 loss 0.287234 (49s)
+    lstm epoch 20/20 loss 0.277266 (88s)
+  [LSTM-AE] P=30.43 R=92.81 F1=45.83 AUC=79.93 AP=44.50 | point F1=40.60 AUC=83.00
+  [USAD] P=39.93 R=91.70 F1=55.64 AUC=84.52 AP=48.36 | point F1=47.49 AUC=91.05
+  expl: SHAP=30.7/-4871.7 IG=30.5/-3920.6 GradxInput=32.6/-6616.4 RecError=58.5/-1315.3 Random=17.1/-3378.1  (HitRate@100 / deletion@3)
+  machine-2-4 done in 12.0 min (total 145.4 min)
+### machine-2-5
+  train (23688, 38) test (23689, 38) anomalous points 980 windows 23590 anomalous windows 3016 segments 21
+    xtimead epoch 1/40 loss 0.369354 (7s)
+    xtimead epoch 11/40 loss 0.070308 (89s)
+    xtimead epoch 21/40 loss 0.024782 (186s)
+    xtimead epoch 31/40 loss 0.007230 (282s)
+    xtimead epoch 40/40 loss 0.001554 (371s)
+  [X-TimeAD] P=89.08 R=85.97 F1=87.50 AUC=96.31 AP=87.17 | point F1=42.49 AUC=90.05
+  [Isolation Forest] P=34.02 R=86.54 F1=48.84 AUC=84.00 AP=39.81 | point F1=25.72 AUC=86.19
+  [PCA] P=78.75 R=91.05 F1=84.45 AUC=96.86 AP=90.61 | point F1=46.26 AUC=91.82
+    lstm epoch 1/20 loss 0.464655 (5s)
+    lstm epoch 11/20 loss 0.312854 (53s)
+    lstm epoch 20/20 loss 0.292658 (94s)
+  [LSTM-AE] P=94.04 R=86.77 F1=90.26 AUC=97.38 AP=89.15 | point F1=47.83 AUC=92.68
+  [USAD] P=28.47 R=77.95 F1=41.71 AUC=72.85 AP=31.19 | point F1=20.70 AUC=80.61
+  expl: SHAP=84.6/-8.8 IG=87.0/25.6 GradxInput=84.7/22.1 RecError=77.7/-17.2 Random=14.9/-93.6  (HitRate@100 / deletion@3)
+  machine-2-5 done in 13.1 min (total 158.5 min)
+### machine-2-6
+  train (28743, 38) test (28743, 38) anomalous points 424 windows 28644 anomalous windows 1121 segments 8
+    xtimead epoch 1/40 loss 0.213244 (8s)
+    xtimead epoch 11/40 loss 0.023428 (102s)
+    xtimead epoch 21/40 loss 0.006906 (208s)
+    xtimead epoch 31/40 loss 0.001691 (316s)
+    xtimead epoch 40/40 loss 0.000614 (412s)
+  [X-TimeAD] P=30.87 R=72.52 F1=43.30 AUC=90.90 AP=44.88 | point F1=28.93 AUC=85.20
+  [Isolation Forest] P=86.74 R=43.18 F1=57.65 AUC=88.23 AP=47.52 | point F1=35.83 AUC=85.42
+  [PCA] P=49.13 R=65.30 F1=56.07 AUC=90.47 AP=52.76 | point F1=30.21 AUC=83.82
+    lstm epoch 1/20 loss 0.358105 (6s)
+    lstm epoch 11/20 loss 0.249667 (48s)
+    lstm epoch 20/20 loss 0.244257 (66s)
+  [LSTM-AE] P=75.20 R=33.81 F1=46.65 AUC=91.96 AP=46.26 | point F1=29.05 AUC=89.96
+  [USAD] P=96.43 R=19.27 F1=32.12 AUC=64.06 AP=28.83 | point F1=16.09 AUC=59.43
+  expl: SHAP=62.4/-3.2 IG=64.4/34.9 GradxInput=64.8/6.6 RecError=61.5/92.2 Random=31.0/-5.9  (HitRate@100 / deletion@3)
+  machine-2-6 done in 9.5 min (total 167.9 min)
+### machine-2-7
+  train (23696, 38) test (23696, 38) anomalous points 417 windows 23597 anomalous windows 2397 segments 20
+    xtimead epoch 1/40 loss 0.332027 (4s)
+    xtimead epoch 11/40 loss 0.038709 (47s)
+    xtimead epoch 21/40 loss 0.017791 (93s)
+    xtimead epoch 31/40 loss 0.006079 (137s)
+    xtimead epoch 40/40 loss 0.001290 (176s)
+  [X-TimeAD] P=83.92 R=38.55 F1=52.83 AUC=82.16 AP=55.56 | point F1=74.03 AUC=93.93
+  [Isolation Forest] P=30.01 R=83.81 F1=44.20 AUC=79.45 AP=36.49 | point F1=74.00 AUC=93.14
+  [PCA] P=82.22 R=80.43 F1=81.32 AUC=92.43 AP=78.10 | point F1=58.57 AUC=95.93
+    lstm epoch 1/20 loss 0.437133 (2s)
+    lstm epoch 11/20 loss 0.285212 (20s)
+    lstm epoch 20/20 loss 0.267883 (39s)
+  [LSTM-AE] P=58.67 R=88.40 F1=70.53 AUC=94.69 AP=75.37 | point F1=74.97 AUC=96.71
+  [USAD] P=77.70 R=18.02 F1=29.26 AUC=56.91 AP=27.44 | point F1=75.78 AUC=85.76
+  expl: SHAP=74.5/-499.0 IG=83.5/-385.0 GradxInput=82.6/-270.3 RecError=84.1/-627.9 Random=20.4/-1006.4  (HitRate@100 / deletion@3)
+  machine-2-7 done in 4.4 min (total 172.3 min)
+### machine-2-8
+  train (23702, 38) test (23703, 38) anomalous points 161 windows 23604 anomalous windows 260 segments 1
+    xtimead epoch 1/40 loss 0.262601 (4s)
+    xtimead epoch 11/40 loss 0.006437 (43s)
+    xtimead epoch 21/40 loss 0.001479 (85s)
+    xtimead epoch 31/40 loss 0.000479 (130s)
+    xtimead epoch 40/40 loss 0.000237 (171s)
+  [X-TimeAD] P=100.00 R=98.08 F1=99.03 AUC=99.08 AP=98.12 | point F1=83.38 AUC=98.44
+  [Isolation Forest] P=100.00 R=88.46 F1=93.88 AUC=98.73 AP=91.23 | point F1=81.89 AUC=99.11
+  [PCA] P=100.00 R=94.62 F1=97.23 AUC=98.57 AP=96.13 | point F1=96.30 AUC=98.07
+    lstm epoch 1/20 loss 0.309210 (1s)
+    lstm epoch 11/20 loss 0.188801 (18s)
+    lstm epoch 20/20 loss 0.182672 (33s)
+  [LSTM-AE] P=100.00 R=96.54 F1=98.24 AUC=98.99 AP=98.04 | point F1=83.38 AUC=98.29
+  [USAD] P=100.00 R=91.54 F1=95.58 AUC=98.11 AP=93.46 | point F1=74.85 AUC=96.86
+  expl: SHAP=99.7/94.6 IG=99.7/94.6 GradxInput=99.7/94.6 RecError=98.8/94.6 Random=89.1/2.9  (HitRate@100 / deletion@3)
+  machine-2-8 done in 4.2 min (total 176.6 min)
+### machine-2-9
+  train (28722, 38) test (28722, 38) anomalous points 1755 windows 28623 anomalous windows 2745 segments 10
+    xtimead epoch 1/40 loss 0.314164 (6s)
+    xtimead epoch 11/40 loss 0.052373 (62s)
+    xtimead epoch 21/40 loss 0.020687 (118s)
+    xtimead epoch 31/40 loss 0.005509 (169s)
+    xtimead epoch 40/40 loss 0.000964 (211s)
+  [X-TimeAD] P=73.89 R=84.74 F1=78.94 AUC=98.01 AP=87.85 | point F1=73.50 AUC=96.77
+  [Isolation Forest] P=23.01 R=94.32 F1=37.00 AUC=80.36 AP=34.19 | point F1=26.59 AUC=79.20
+  [PCA] P=82.54 R=84.88 F1=83.69 AUC=98.66 AP=91.12 | point F1=73.20 AUC=97.18
+    lstm epoch 1/20 loss 0.436990 (2s)
+    lstm epoch 11/20 loss 0.304753 (22s)
+    lstm epoch 20/20 loss 0.299253 (39s)
+  [LSTM-AE] P=75.10 R=81.20 F1=78.03 AUC=97.82 AP=87.17 | point F1=72.59 AUC=96.55
+  [USAD] P=70.34 R=65.32 F1=67.74 AUC=93.17 AP=74.82 | point F1=59.14 AUC=94.47
+  expl: SHAP=67.1/49.6 IG=66.2/49.6 GradxInput=63.7/54.3 RecError=66.1/68.4 Random=26.4/-2.5  (HitRate@100 / deletion@3)
+  machine-2-9 done in 5.5 min (total 182.1 min)
+### machine-3-1
+  train (28700, 38) test (28700, 38) anomalous points 308 windows 28601 anomalous windows 704 segments 4
+    xtimead epoch 1/40 loss 0.209048 (5s)
+    xtimead epoch 11/40 loss 0.018776 (60s)
+    xtimead epoch 21/40 loss 0.003702 (114s)
+    xtimead epoch 31/40 loss 0.000446 (168s)
+    xtimead epoch 40/40 loss 0.000167 (216s)
+  [X-TimeAD] P=82.22 R=66.34 F1=73.43 AUC=92.69 AP=71.51 | point F1=55.10 AUC=91.81
+  [Isolation Forest] P=12.16 R=30.40 F1=17.37 AUC=62.76 AP=11.59 | point F1=30.39 AUC=52.03
+  [PCA] P=99.66 R=41.62 F1=58.72 AUC=81.27 AP=50.73 | point F1=50.11 AUC=64.59
+    lstm epoch 1/20 loss 0.387178 (2s)
+    lstm epoch 11/20 loss 0.303848 (15s)
+    lstm epoch 20/20 loss 0.296500 (29s)
+  [LSTM-AE] P=97.40 R=58.52 F1=73.11 AUC=90.22 AP=68.32 | point F1=57.55 AUC=91.66
+  [USAD] P=100.00 R=29.12 F1=45.10 AUC=67.83 AP=33.34 | point F1=43.80 AUC=66.44
+  expl: SHAP=65.1/100.0 IG=64.8/100.0 GradxInput=65.6/100.0 RecError=57.7/99.9 Random=19.4/2.2  (HitRate@100 / deletion@3)
+  machine-3-1 done in 5.1 min (total 187.2 min)
+### machine-3-2
+  train (23702, 38) test (23703, 38) anomalous points 1109 windows 23604 anomalous windows 2018 segments 9
+    xtimead epoch 1/40 loss 0.392621 (4s)
+    xtimead epoch 11/40 loss 0.051356 (43s)
+    xtimead epoch 21/40 loss 0.016980 (87s)
+    xtimead epoch 31/40 loss 0.004199 (132s)
+    xtimead epoch 40/40 loss 0.000718 (173s)
+  [X-TimeAD] P=22.55 R=46.58 F1=30.39 AUC=68.24 AP=24.99 | point F1=16.65 AUC=60.93
+  [Isolation Forest] P=32.43 R=21.85 F1=26.11 AUC=63.53 AP=19.58 | point F1=17.74 AUC=58.09
+  [PCA] P=77.61 R=51.54 F1=61.94 AUC=69.29 AP=54.80 | point F1=30.72 AUC=58.50
+    lstm epoch 1/20 loss 0.591549 (3s)
+    lstm epoch 11/20 loss 0.513493 (19s)
+    lstm epoch 20/20 loss 0.503481 (33s)
+  [LSTM-AE] P=25.27 R=54.61 F1=34.55 AUC=67.41 AP=24.15 | point F1=18.58 AUC=62.08
+  [USAD] P=11.74 R=57.38 F1=19.49 AUC=51.28 AP=12.36 | point F1=15.56 AUC=58.52
+  expl: SHAP=18.3/-12614.1 IG=20.0/-9269.7 GradxInput=42.0/-10239.6 RecError=54.3/-2181.4 Random=3.4/-5881.7  (HitRate@100 / deletion@3)
+  machine-3-2 done in 4.5 min (total 191.7 min)
+### machine-3-3
+  train (23703, 38) test (23703, 38) anomalous points 632 windows 23604 anomalous windows 3206 segments 28
+    xtimead epoch 1/40 loss 0.391685 (4s)
+    xtimead epoch 11/40 loss 0.089726 (48s)
+    xtimead epoch 21/40 loss 0.041195 (94s)
+    xtimead epoch 31/40 loss 0.012533 (130s)
+    xtimead epoch 40/40 loss 0.002293 (162s)
+  [X-TimeAD] P=39.17 R=75.98 F1=51.69 AUC=85.17 AP=36.64 | point F1=18.68 AUC=81.24
+  [Isolation Forest] P=29.90 R=55.61 F1=38.89 AUC=74.83 AP=32.37 | point F1=33.65 AUC=83.17
+  [PCA] P=52.19 R=63.44 F1=57.27 AUC=79.90 AP=41.29 | point F1=37.56 AUC=84.46
+    lstm epoch 1/20 loss 0.516708 (1s)
+    lstm epoch 11/20 loss 0.386477 (16s)
+    lstm epoch 20/20 loss 0.356306 (29s)
+  [LSTM-AE] P=62.87 R=82.50 F1=71.36 AUC=92.61 AP=55.65 | point F1=22.18 AUC=86.19
+  [USAD] P=25.94 R=64.35 F1=36.97 AUC=64.63 AP=17.67 | point F1=9.55 AUC=64.15
+  expl: SHAP=46.2/-7576.7 IG=59.6/-10692.1 GradxInput=54.2/-23460.8 RecError=50.7/-8193.6 Random=16.1/-7865.6  (HitRate@100 / deletion@3)
+  machine-3-3 done in 4.5 min (total 196.2 min)
+### machine-3-4
+  train (23687, 38) test (23687, 38) anomalous points 977 windows 23588 anomalous windows 1769 segments 8
+    xtimead epoch 1/40 loss 0.262948 (6s)
+    xtimead epoch 11/40 loss 0.015935 (59s)
+    xtimead epoch 21/40 loss 0.003529 (111s)
+    xtimead epoch 31/40 loss 0.000599 (164s)
+    xtimead epoch 40/40 loss 0.000251 (212s)
+  [X-TimeAD] P=98.14 R=56.81 F1=71.97 AUC=81.41 AP=66.47 | point F1=87.96 AUC=91.64
+  [Isolation Forest] P=43.42 R=63.76 F1=51.66 AUC=87.60 AP=47.72 | point F1=27.40 AUC=81.65
+  [PCA] P=45.94 R=45.79 F1=45.87 AUC=61.32 AP=37.82 | point F1=32.36 AUC=42.46
+    lstm epoch 1/20 loss 0.516977 (2s)
+    lstm epoch 11/20 loss 0.372985 (27s)
+    lstm epoch 20/20 loss 0.353633 (51s)
+  [LSTM-AE] P=97.76 R=56.76 F1=71.82 AUC=81.38 AP=66.47 | point F1=87.96 AUC=91.55
+  [USAD] P=98.50 R=51.84 F1=67.93 AUC=85.72 AP=69.21 | point F1=83.83 AUC=92.76
+  expl: SHAP=25.0/99.9 IG=25.0/99.9 GradxInput=25.6/99.9 RecError=21.9/99.9 Random=10.6/6.9  (HitRate@100 / deletion@3)
+  machine-3-4 done in 5.4 min (total 201.5 min)
+### machine-3-5
+  train (23690, 38) test (23691, 38) anomalous points 426 windows 23592 anomalous windows 1515 segments 11
+    xtimead epoch 1/40 loss 0.312076 (6s)
+    xtimead epoch 11/40 loss 0.036519 (60s)
+    xtimead epoch 21/40 loss 0.014335 (115s)
+    xtimead epoch 31/40 loss 0.004312 (166s)
+    xtimead epoch 40/40 loss 0.001086 (213s)
+  [X-TimeAD] P=87.95 R=44.82 F1=59.38 AUC=81.77 AP=51.63 | point F1=47.45 AUC=78.13
+  [Isolation Forest] P=86.82 R=14.79 F1=25.27 AUC=64.15 AP=22.77 | point F1=41.81 AUC=68.79
+  [PCA] P=49.76 R=27.92 F1=35.77 AUC=75.98 AP=29.92 | point F1=28.90 AUC=80.45
+    lstm epoch 1/20 loss 0.460101 (2s)
+    lstm epoch 11/20 loss 0.352973 (23s)
+    lstm epoch 20/20 loss 0.322434 (44s)
+  [LSTM-AE] P=65.96 R=43.37 F1=52.33 AUC=75.06 AP=47.94 | point F1=45.82 AUC=74.16
+  [USAD] P=9.94 R=97.62 F1=18.04 AUC=65.83 AP=11.20 | point F1=9.27 AUC=68.88
+  expl: SHAP=63.0/98.9 IG=62.9/98.9 GradxInput=63.1/98.9 RecError=63.1/98.9 Random=20.8/9.7  (HitRate@100 / deletion@3)
+  machine-3-5 done in 5.3 min (total 206.9 min)
+### machine-3-6
+  train (28726, 38) test (28726, 38) anomalous points 1194 windows 28627 anomalous windows 2283 segments 11
+    xtimead epoch 1/40 loss 0.206737 (6s)
+    xtimead epoch 11/40 loss 0.006684 (70s)
+    xtimead epoch 21/40 loss 0.000971 (134s)
+    xtimead epoch 31/40 loss 0.000373 (197s)
+    xtimead epoch 40/40 loss 0.000221 (253s)
+  [X-TimeAD] P=99.33 R=84.10 F1=91.08 AUC=99.00 AP=95.22 | point F1=63.75 AUC=97.00
+  [Isolation Forest] P=56.64 R=81.43 F1=66.81 AUC=96.13 AP=72.39 | point F1=62.74 AUC=97.30
+  [PCA] P=72.04 R=69.51 F1=70.75 AUC=95.74 AP=77.02 | point F1=46.76 AUC=92.88
+    lstm epoch 1/20 loss 0.303455 (2s)
+    lstm epoch 11/20 loss 0.182917 (31s)
+    lstm epoch 20/20 loss 0.177273 (57s)
+  [LSTM-AE] P=99.20 R=86.38 F1=92.34 AUC=98.89 AP=95.02 | point F1=65.62 AUC=97.10
+  [USAD] P=52.25 R=44.20 F1=47.89 AUC=72.16 AP=38.45 | point F1=25.33 AUC=62.71
+  expl: SHAP=52.2/99.1 IG=52.0/99.1 GradxInput=52.1/99.1 RecError=58.4/99.1 Random=21.5/4.5  (HitRate@100 / deletion@3)
+  machine-3-6 done in 6.6 min (total 213.4 min)
+### machine-3-7
+  train (28705, 38) test (28705, 38) anomalous points 434 windows 28606 anomalous windows 929 segments 5
+    xtimead epoch 1/40 loss 0.342074 (6s)
+    xtimead epoch 11/40 loss 0.073592 (71s)
+    xtimead epoch 21/40 loss 0.023810 (135s)
+    xtimead epoch 31/40 loss 0.005976 (199s)
+    xtimead epoch 40/40 loss 0.001311 (254s)
+  [X-TimeAD] P=100.00 R=28.42 F1=44.26 AUC=85.09 AP=41.33 | point F1=48.71 AUC=83.20
+  [Isolation Forest] P=74.94 R=32.19 F1=45.03 AUC=79.08 AP=35.67 | point F1=54.30 AUC=83.81
+  [PCA] P=45.15 R=46.07 F1=45.60 AUC=85.49 AP=38.77 | point F1=47.18 AUC=84.51
+    lstm epoch 1/20 loss 0.507015 (3s)
+    lstm epoch 11/20 loss 0.437589 (28s)
+    lstm epoch 20/20 loss 0.434621 (51s)
+  [LSTM-AE] P=79.25 R=41.12 F1=54.15 AUC=85.85 AP=49.91 | point F1=49.36 AUC=83.83
+  [USAD] P=100.00 R=33.69 F1=50.40 AUC=63.90 AP=37.33 | point F1=60.20 AUC=72.88
+  expl: SHAP=71.8/99.7 IG=72.4/99.7 GradxInput=73.1/99.7 RecError=66.1/99.7 Random=61.5/6.0  (HitRate@100 / deletion@3)
+  machine-3-7 done in 6.2 min (total 219.7 min)
+### machine-3-8
+  train (28703, 38) test (28704, 38) anomalous points 1371 windows 28605 anomalous windows 1965 segments 6
+    xtimead epoch 1/40 loss 0.327089 (6s)
+    xtimead epoch 11/40 loss 0.077215 (68s)
+    xtimead epoch 21/40 loss 0.033275 (130s)
+    xtimead epoch 31/40 loss 0.010825 (193s)
+    xtimead epoch 40/40 loss 0.002719 (248s)
+  [X-TimeAD] P=78.98 R=62.14 F1=69.55 AUC=92.09 AP=67.04 | point F1=51.72 AUC=89.43
+  [Isolation Forest] P=60.08 R=57.91 F1=58.98 AUC=91.65 AP=61.00 | point F1=52.80 AUC=93.19
+  [PCA] P=67.99 R=44.33 F1=53.67 AUC=86.94 AP=55.34 | point F1=44.57 AUC=85.29
+    lstm epoch 1/20 loss 0.474103 (2s)
+    lstm epoch 11/20 loss 0.347168 (28s)
+    lstm epoch 20/20 loss 0.340274 (52s)
+  [LSTM-AE] P=91.71 R=37.71 F1=53.44 AUC=87.86 AP=53.02 | point F1=37.04 AUC=83.92
+  [USAD] P=46.69 R=51.04 F1=48.77 AUC=89.96 AP=50.39 | point F1=44.16 AUC=90.40
+  expl: SHAP=66.3/-150.8 IG=66.1/-249.6 GradxInput=64.7/-218.1 RecError=62.1/-62.4 Random=23.0/-61.5  (HitRate@100 / deletion@3)
+  machine-3-8 done in 6.3 min (total 225.9 min)
+### machine-3-9
+  train (28713, 38) test (28713, 38) anomalous points 303 windows 28614 anomalous windows 699 segments 4
+    xtimead epoch 1/40 loss 0.193538 (5s)
+    xtimead epoch 11/40 loss 0.017214 (63s)
+    xtimead epoch 21/40 loss 0.003210 (124s)
+    xtimead epoch 31/40 loss 0.000352 (186s)
+    xtimead epoch 40/40 loss 0.000159 (241s)
+  [X-TimeAD] P=100.00 R=41.92 F1=59.07 AUC=87.98 AP=51.23 | point F1=43.96 AUC=82.73
+  [Isolation Forest] P=11.11 R=14.31 F1=12.51 AUC=53.93 AP=4.13 | point F1=3.87 AUC=47.38
+  [PCA] P=100.00 R=41.92 F1=59.07 AUC=90.12 AP=51.88 | point F1=43.96 AUC=83.35
+    lstm epoch 1/20 loss 0.380615 (3s)
+    lstm epoch 11/20 loss 0.306359 (28s)
+    lstm epoch 20/20 loss 0.305685 (53s)
+  [LSTM-AE] P=94.92 R=58.80 F1=72.61 AUC=88.09 AP=66.01 | point F1=48.99 AUC=85.07
+  [USAD] P=99.46 R=26.47 F1=41.81 AUC=70.21 AP=30.32 | point F1=35.32 AUC=66.06
+  expl: SHAP=77.6/100.0 IG=77.2/100.0 GradxInput=78.9/99.9 RecError=80.6/100.0 Random=37.8/2.4  (HitRate@100 / deletion@3)
+  machine-3-9 done in 6.0 min (total 231.9 min)
+### machine-3-10
+  train (23692, 38) test (23693, 38) anomalous points 1047 windows 23594 anomalous windows 2334 segments 13
+    xtimead epoch 1/40 loss 0.276679 (5s)
+    xtimead epoch 11/40 loss 0.038395 (56s)
+    xtimead epoch 21/40 loss 0.007301 (107s)
+    xtimead epoch 31/40 loss 0.001253 (158s)
+    xtimead epoch 40/40 loss 0.000482 (203s)
+  [X-TimeAD] P=96.33 R=38.22 F1=54.72 AUC=71.92 AP=45.29 | point F1=62.90 AUC=82.11
+  [Isolation Forest] P=99.72 R=46.14 F1=63.09 AUC=72.50 AP=54.09 | point F1=77.08 AUC=87.32
+  [PCA] P=83.46 R=65.72 F1=73.54 AUC=87.44 AP=64.58 | point F1=60.71 AUC=88.70
+    lstm epoch 1/20 loss 0.314845 (2s)
+    lstm epoch 11/20 loss 0.212504 (23s)
+    lstm epoch 20/20 loss 0.203133 (43s)
+  [LSTM-AE] P=93.18 R=46.23 F1=61.80 AUC=83.70 AP=60.06 | point F1=57.27 AUC=91.27
+  [USAD] P=100.00 R=41.39 F1=58.55 AUC=62.75 AP=49.94 | point F1=75.82 AUC=83.64
+  expl: SHAP=71.1/25.1 IG=74.3/28.7 GradxInput=75.9/26.1 RecError=81.5/19.4 Random=34.9/-48.5  (HitRate@100 / deletion@3)
+  machine-3-10 done in 5.1 min (total 237.0 min)
+### machine-3-11
+  train (28695, 38) test (28696, 38) anomalous points 198 windows 28597 anomalous windows 440 segments 3
+    xtimead epoch 1/40 loss 0.281235 (6s)
+    xtimead epoch 11/40 loss 0.082509 (68s)
+    xtimead epoch 21/40 loss 0.030964 (129s)
+    xtimead epoch 31/40 loss 0.008460 (191s)
+    xtimead epoch 40/40 loss 0.001899 (247s)
+  [X-TimeAD] P=100.00 R=70.23 F1=82.51 AUC=95.27 AP=78.93 | point F1=35.11 AUC=88.91
+  [Isolation Forest] P=40.00 R=45.45 F1=42.55 AUC=79.98 AP=35.30 | point F1=24.93 AUC=81.04
+  [PCA] P=100.00 R=70.23 F1=82.51 AUC=97.25 AP=79.92 | point F1=35.11 AUC=93.36
+    lstm epoch 1/20 loss 0.385846 (2s)
+    lstm epoch 11/20 loss 0.313916 (28s)
+    lstm epoch 20/20 loss 0.310612 (48s)
+  [LSTM-AE] P=100.00 R=70.23 F1=82.51 AUC=95.38 AP=78.91 | point F1=35.11 AUC=89.18
+  [USAD] P=100.00 R=18.41 F1=31.09 AUC=85.10 AP=24.22 | point F1=22.22 AUC=81.61
+  expl: SHAP=68.6/99.9 IG=67.1/99.9 GradxInput=65.1/99.9 RecError=56.1/99.9 Random=41.2/14.8  (HitRate@100 / deletion@3)
+  machine-3-11 done in 6.1 min (total 243.1 min)
+ALL DONE

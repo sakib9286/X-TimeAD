@@ -1,0 +1,41 @@
+{
+ "machine": "machine-2-8",
+ "seed": 42,
+ "n_test": 23703,
+ "n_windows": 23604,
+ "detection": {
+  "AnomalyTransformer": {
+   "precision": 0.6903409090909091,
+   "recall": 0.9346153846153846,
+   "f1": 0.7941176470588236,
+   "auc": 0.9402400386197081,
+   "ap": 0.8270237573014696,
+   "accuracy": 0.994661921708185,
+   "tn": 23235,
+   "fp": 109,
+   "fn": 17,
+   "tp": 243,
+   "threshold": 297.6268615722656,
+   "pt_precision": 0.9473684210526315,
+   "pt_recall": 0.8944099378881988,
+   "pt_f1": 0.9201277955271566,
+   "pt_auc": 0.9058793297138826,
+   "pt_ap": 0.8808042120151856,
+   "pct999_precision": 0.043377365226704746,
+   "pct999_recall": 0.9346153846153846,
+   "pct999_f1": 0.08290685772773797,
+   "method": "AnomalyTransformer"
+  }
+ },
+ "train_time_s": {
+  "AnomalyTransformer": 306.90720772743225
+ },
+ "segments": [
+  {
+   "start": 17580,
+   "end": 17740,
+   "length": 161,
+   "AnomalyTransformer": 0.8944099378881988
+  }
+ ]
+}

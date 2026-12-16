@@ -1,0 +1,133 @@
+=== 2026-12-14 14:04:36 part=sens smoke=False
+{"python": "3.11.16", "torch": "2.8.0+cu128", "cuda": "12.8", "cudnn": 91002, "numpy": "2.4.6", "pandas": "3.1.2", "sklearn": "1.6.1", "shap": "0.51.0", "os": "Linux-5.14.0-427.13.1.el9_4.x86_64-x86_64-with-glibc2.34", "scipy": "1.17.1", "gpu": "NVIDIA H100 80GB HBM3", "gpu_mem_gb": 79.2, "n_gpu": 1, "cpu": "Intel(R) Xeon(R) Platinum 8470", "cpu_threads": 104, "ram_gb": 1007.1}
+data folder: data/ServerMachineDataset
+### sensitivity machine-1-1
+    W=50 epoch 1/40 loss 0.224157 (7s)
+    W=50 epoch 11/40 loss 0.013996 (81s)
+    W=50 epoch 21/40 loss 0.004701 (156s)
+    W=50 epoch 31/40 loss 0.001472 (229s)
+    W=50 epoch 40/40 loss 0.000409 (297s)
+  [W=50] P=64.91 R=82.66 F1=72.72 AUC=94.67 AP=76.46 | point F1=65.67 AUC=93.40
+    W=100 epoch 1/40 loss 0.231973 (13s)
+    W=100 epoch 11/40 loss 0.012442 (143s)
+    W=100 epoch 21/40 loss 0.003659 (263s)
+    W=100 epoch 31/40 loss 0.000813 (384s)
+    W=100 epoch 40/40 loss 0.000281 (495s)
+  [W=100] P=78.85 R=82.56 F1=80.66 AUC=96.96 AP=82.46 | point F1=68.25 AUC=95.32
+    W=200 epoch 1/40 loss 0.240469 (15s)
+    W=200 epoch 11/40 loss 0.011071 (190s)
+    W=200 epoch 21/40 loss 0.002667 (378s)
+    W=200 epoch 31/40 loss 0.000456 (556s)
+    W=200 epoch 40/40 loss 0.000219 (732s)
+  [W=200] P=78.93 R=96.29 F1=86.75 AUC=97.90 AP=85.05 | point F1=74.20 AUC=96.18
+    stride=5 epoch 1/40 loss 0.496951 (2s)
+    stride=5 epoch 11/40 loss 0.054811 (21s)
+    stride=5 epoch 21/40 loss 0.033643 (40s)
+    stride=5 epoch 31/40 loss 0.023911 (58s)
+    stride=5 epoch 40/40 loss 0.018175 (76s)
+  [stride=5] P=72.68 R=85.23 F1=78.45 AUC=96.63 AP=80.20 | point F1=69.78 AUC=95.47
+    stride=10 epoch 1/40 loss 0.631479 (1s)
+    stride=10 epoch 11/40 loss 0.089748 (11s)
+    stride=10 epoch 21/40 loss 0.054826 (20s)
+    stride=10 epoch 31/40 loss 0.041490 (30s)
+    stride=10 epoch 40/40 loss 0.034162 (39s)
+  [stride=10] P=70.55 R=88.84 F1=78.64 AUC=96.82 AP=80.26 | point F1=69.11 AUC=95.89
+  bg random n=100 draw=0: HitRate@100=64.53 tau=1.000 top5=1.00
+  bg random n=100 draw=1: HitRate@100=65.30 tau=0.931 top5=0.97
+  bg random n=100 draw=2: HitRate@100=64.97 tau=0.946 top5=0.97
+  bg random n=100 draw=3: HitRate@100=65.06 tau=0.954 top5=0.99
+  bg random n=100 draw=4: HitRate@100=64.29 tau=0.949 top5=0.98
+  bg random n=10 draw=0: HitRate@100=64.47 tau=0.894 top5=0.97
+  bg random n=25 draw=0: HitRate@100=64.47 tau=0.938 top5=0.98
+  bg random n=50 draw=0: HitRate@100=64.88 tau=0.947 top5=0.97
+  bg random n=200 draw=0: HitRate@100=64.29 tau=0.950 top5=0.99
+  bg evenly spaced n=100 draw=0: HitRate@100=65.30 tau=0.946 top5=0.99
+  bg k-means n=100 draw=0: HitRate@100=64.20 tau=0.916 top5=0.98
+  machine-1-1 done in 54.4 min (total 54.4 min)
+### sensitivity machine-2-1
+    W=50 epoch 1/40 loss 0.369026 (5s)
+    W=50 epoch 11/40 loss 0.048103 (64s)
+    W=50 epoch 21/40 loss 0.020922 (115s)
+    W=50 epoch 31/40 loss 0.008592 (165s)
+    W=50 epoch 40/40 loss 0.002984 (220s)
+  [W=50] P=50.86 R=60.65 F1=55.33 AUC=88.95 AP=59.98 | point F1=39.78 AUC=86.19
+    W=100 epoch 1/40 loss 0.374098 (12s)
+    W=100 epoch 11/40 loss 0.042156 (99s)
+    W=100 epoch 21/40 loss 0.013988 (199s)
+    W=100 epoch 31/40 loss 0.003406 (306s)
+    W=100 epoch 40/40 loss 0.000767 (402s)
+  [W=100] P=59.68 R=62.72 F1=61.16 AUC=91.79 AP=69.69 | point F1=43.19 AUC=87.91
+    W=200 epoch 1/40 loss 0.378154 (17s)
+    W=200 epoch 11/40 loss 0.037767 (180s)
+    W=200 epoch 21/40 loss 0.009515 (344s)
+    W=200 epoch 31/40 loss 0.001509 (481s)
+    W=200 epoch 40/40 loss 0.000420 (619s)
+  [W=200] P=82.76 R=55.07 F1=66.13 AUC=91.72 AP=76.58 | point F1=43.15 AUC=87.61
+    stride=5 epoch 1/40 loss 0.670286 (2s)
+    stride=5 epoch 11/40 loss 0.160024 (22s)
+    stride=5 epoch 21/40 loss 0.109488 (41s)
+    stride=5 epoch 31/40 loss 0.077630 (61s)
+    stride=5 epoch 40/40 loss 0.058700 (78s)
+  [stride=5] P=49.91 R=78.06 F1=60.89 AUC=89.62 AP=65.88 | point F1=35.55 AUC=83.31
+    stride=10 epoch 1/40 loss 0.807523 (1s)
+    stride=10 epoch 11/40 loss 0.213321 (11s)
+    stride=10 epoch 21/40 loss 0.161634 (21s)
+    stride=10 epoch 31/40 loss 0.132157 (30s)
+    stride=10 epoch 40/40 loss 0.112254 (39s)
+  [stride=10] P=48.97 R=71.55 F1=58.14 AUC=88.03 AP=65.67 | point F1=34.09 AUC=79.83
+  bg random n=100 draw=0: HitRate@100=51.19 tau=1.000 top5=1.00
+  bg random n=100 draw=1: HitRate@100=54.70 tau=0.874 top5=0.82
+  bg random n=100 draw=2: HitRate@100=50.26 tau=0.748 top5=0.73
+  bg random n=100 draw=3: HitRate@100=51.71 tau=0.802 top5=0.78
+  bg random n=100 draw=4: HitRate@100=49.12 tau=0.811 top5=0.85
+  bg random n=10 draw=0: HitRate@100=49.04 tau=0.676 top5=0.61
+  bg random n=25 draw=0: HitRate@100=48.92 tau=0.878 top5=0.92
+  bg random n=50 draw=0: HitRate@100=49.52 tau=0.887 top5=0.93
+  bg random n=200 draw=0: HitRate@100=51.01 tau=0.776 top5=0.78
+  bg evenly spaced n=100 draw=0: HitRate@100=51.49 tau=0.830 top5=0.85
+  bg k-means n=100 draw=0: HitRate@100=52.65 tau=0.804 top5=0.84
+  machine-2-1 done in 62.7 min (total 117.1 min)
+### sensitivity machine-3-2
+    W=50 epoch 1/40 loss 0.385719 (6s)
+    W=50 epoch 11/40 loss 0.056942 (60s)
+    W=50 epoch 21/40 loss 0.023957 (108s)
+    W=50 epoch 31/40 loss 0.009162 (147s)
+    W=50 epoch 40/40 loss 0.002879 (182s)
+  [W=50] P=43.10 R=39.84 F1=41.40 AUC=80.50 AP=40.31 | point F1=31.59 AUC=79.97
+    W=100 epoch 1/40 loss 0.390315 (7s)
+    W=100 epoch 11/40 loss 0.050740 (90s)
+    W=100 epoch 21/40 loss 0.016312 (188s)
+    W=100 epoch 31/40 loss 0.004074 (286s)
+    W=100 epoch 40/40 loss 0.000739 (375s)
+  [W=100] P=60.03 R=39.89 F1=47.93 AUC=78.10 AP=45.64 | point F1=25.78 AUC=72.66
+    W=200 epoch 1/40 loss 0.392453 (15s)
+    W=200 epoch 11/40 loss 0.046087 (164s)
+    W=200 epoch 21/40 loss 0.012097 (320s)
+    W=200 epoch 31/40 loss 0.001824 (455s)
+    W=200 epoch 40/40 loss 0.000401 (605s)
+  [W=200] P=50.27 R=56.23 F1=53.08 AUC=78.03 AP=49.82 | point F1=26.23 AUC=73.97
+    stride=5 epoch 1/40 loss 0.694281 (2s)
+    stride=5 epoch 11/40 loss 0.158381 (24s)
+    stride=5 epoch 21/40 loss 0.109321 (45s)
+    stride=5 epoch 31/40 loss 0.083159 (67s)
+    stride=5 epoch 40/40 loss 0.067211 (86s)
+  [stride=5] P=68.51 R=51.54 F1=58.82 AUC=71.80 AP=51.19 | point F1=29.54 AUC=63.77
+    stride=10 epoch 1/40 loss 0.827498 (1s)
+    stride=10 epoch 11/40 loss 0.223991 (12s)
+    stride=10 epoch 21/40 loss 0.160164 (22s)
+    stride=10 epoch 31/40 loss 0.129908 (33s)
+    stride=10 epoch 40/40 loss 0.111700 (43s)
+  [stride=10] P=57.25 R=46.58 F1=51.37 AUC=78.43 AP=47.15 | point F1=26.49 AUC=74.02
+  bg random n=100 draw=0: HitRate@100=27.67 tau=1.000 top5=1.00
+  bg random n=100 draw=1: HitRate@100=34.67 tau=0.797 top5=0.64
+  bg random n=100 draw=2: HitRate@100=35.33 tau=0.766 top5=0.61
+  bg random n=100 draw=3: HitRate@100=53.50 tau=0.673 top5=0.40
+  bg random n=100 draw=4: HitRate@100=36.00 tau=0.662 top5=0.52
+  bg random n=10 draw=0: HitRate@100=53.00 tau=0.711 top5=0.50
+  bg random n=25 draw=0: HitRate@100=55.83 tau=0.765 top5=0.61
+  bg random n=50 draw=0: HitRate@100=23.50 tau=0.801 top5=0.65
+  bg random n=200 draw=0: HitRate@100=42.83 tau=0.677 top5=0.42
+  bg evenly spaced n=100 draw=0: HitRate@100=27.67 tau=0.696 top5=0.57
+  bg k-means n=100 draw=0: HitRate@100=43.50 tau=0.622 top5=0.43
+  machine-3-2 done in 42.2 min (total 159.3 min)
+ALL DONE

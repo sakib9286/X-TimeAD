@@ -1,0 +1,508 @@
+=== 2026-12-14 14:04:36 part=mask smoke=False
+{"python": "3.11.16", "torch": "2.8.0+cu128", "cuda": "12.8", "cudnn": 91002, "numpy": "2.4.6", "pandas": "3.1.2", "sklearn": "1.6.1", "shap": "0.51.0", "os": "Linux-5.14.0-427.13.1.el9_4.x86_64-x86_64-with-glibc2.34", "scipy": "1.17.1", "gpu": "NVIDIA H100 80GB HBM3", "gpu_mem_gb": 79.2, "n_gpu": 1, "cpu": "Intel(R) Xeon(R) Platinum 8470", "cpu_threads": 104, "ram_gb": 1007.1}
+data folder: data/ServerMachineDataset
+### machine-1-1
+    base epoch 1/40 loss 0.231973 (13s)
+    base epoch 11/40 loss 0.012442 (143s)
+    base epoch 21/40 loss 0.003659 (273s)
+    base epoch 31/40 loss 0.000813 (402s)
+    base epoch 40/40 loss 0.000281 (517s)
+    masked epoch 1/40 loss 0.306550 (12s)
+    masked epoch 11/40 loss 0.109463 (121s)
+    masked epoch 21/40 loss 0.093165 (256s)
+    masked epoch 31/40 loss 0.078900 (357s)
+    masked epoch 40/40 loss 0.077080 (472s)
+  [base-raw] P=78.85 R=82.56 F1=80.66 AUC=96.96 AP=82.46 | point F1=68.25 AUC=95.32
+  [base-norm] P=78.46 R=80.87 F1=79.64 AUC=96.53 AP=81.09 | point F1=67.66 AUC=94.70
+  expl[base-norm]: SHAP=67.9/96.9 IG=69.4/96.8 GradxInput=66.1/96.6 Error=62.2/95.3 Random=31.8/-0.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=81.96 R=81.84 F1=81.90 AUC=97.45 AP=83.74 | point F1=75.21 AUC=96.48
+  [masked-norm] P=71.67 R=87.38 F1=78.75 AUC=96.57 AP=79.54 | point F1=67.54 AUC=95.06
+  expl[masked-norm]: SHAP=67.5/87.5 IG=68.2/87.0 GradxInput=65.9/86.0 Error=64.6/85.7 Random=32.3/-0.0  (HitRate@100 / median deletion@3)
+  machine-1-1 done in 22.7 min (total 22.7 min)
+### machine-1-2
+    base epoch 1/40 loss 0.458055 (10s)
+    base epoch 11/40 loss 0.048441 (120s)
+    base epoch 21/40 loss 0.019978 (213s)
+    base epoch 31/40 loss 0.006842 (293s)
+    base epoch 40/40 loss 0.001505 (374s)
+    masked epoch 1/40 loss 0.632210 (10s)
+    masked epoch 11/40 loss 0.253823 (108s)
+    masked epoch 21/40 loss 0.216847 (207s)
+    masked epoch 31/40 loss 0.173047 (305s)
+    masked epoch 40/40 loss 0.176617 (383s)
+  [base-raw] P=62.28 R=75.98 F1=68.45 AUC=95.79 AP=63.89 | point F1=39.56 AUC=93.72
+  [base-norm] P=60.37 R=73.37 F1=66.23 AUC=94.92 AP=63.24 | point F1=42.83 AUC=92.79
+  expl[base-norm]: SHAP=46.9/73.2 IG=55.8/73.3 GradxInput=59.7/89.2 Error=55.7/76.8 Random=22.2/-12.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=78.97 R=52.94 F1=63.38 AUC=91.04 AP=67.72 | point F1=41.50 AUC=87.53
+  [masked-norm] P=67.59 R=53.92 F1=59.99 AUC=93.61 AP=65.27 | point F1=43.69 AUC=91.19
+  expl[masked-norm]: SHAP=60.8/13.1 IG=61.8/5.9 GradxInput=62.2/20.1 Error=63.4/22.6 Random=22.4/-7.4  (HitRate@100 / median deletion@3)
+  machine-1-2 done in 17.9 min (total 40.6 min)
+### machine-1-3
+    base epoch 1/40 loss 0.448898 (10s)
+    base epoch 11/40 loss 0.094239 (109s)
+    base epoch 21/40 loss 0.024858 (205s)
+    base epoch 31/40 loss 0.005130 (296s)
+    base epoch 40/40 loss 0.001247 (374s)
+    masked epoch 1/40 loss 0.515910 (11s)
+    masked epoch 11/40 loss 0.198654 (104s)
+    masked epoch 21/40 loss 0.147954 (186s)
+    masked epoch 31/40 loss 0.121518 (282s)
+    masked epoch 40/40 loss 0.103317 (370s)
+  [base-raw] P=32.14 R=39.55 F1=35.47 AUC=72.98 AP=25.37 | point F1=23.65 AUC=69.21
+  [base-norm] P=31.53 R=39.50 F1=35.07 AUC=73.67 AP=25.35 | point F1=23.27 AUC=70.20
+  expl[base-norm]: SHAP=35.3/-4.1 IG=61.2/-1396.8 GradxInput=64.1/-1723.5 Error=55.0/-557.4 Random=36.0/-6.7  (HitRate@100 / median deletion@3)
+  [masked-raw] P=33.31 R=52.32 F1=40.71 AUC=79.55 AP=29.20 | point F1=26.30 AUC=82.83
+  [masked-norm] P=32.64 R=51.62 F1=39.99 AUC=82.33 AP=30.88 | point F1=22.94 AUC=79.23
+  expl[masked-norm]: SHAP=48.5/-13.9 IG=60.1/-19.4 GradxInput=57.3/-19.4 Error=55.7/-19.5 Random=29.3/-15.1  (HitRate@100 / median deletion@3)
+  machine-1-3 done in 17.7 min (total 58.3 min)
+### machine-1-4
+    base epoch 1/40 loss 0.437913 (11s)
+    base epoch 11/40 loss 0.095971 (97s)
+    base epoch 21/40 loss 0.029845 (199s)
+    base epoch 31/40 loss 0.008600 (306s)
+    base epoch 40/40 loss 0.002321 (401s)
+    masked epoch 1/40 loss 0.496844 (11s)
+    masked epoch 11/40 loss 0.195012 (122s)
+    masked epoch 21/40 loss 0.134105 (221s)
+    masked epoch 31/40 loss 0.114308 (337s)
+    masked epoch 40/40 loss 0.096450 (415s)
+  [base-raw] P=33.32 R=40.88 F1=36.71 AUC=79.29 AP=32.96 | point F1=23.15 AUC=78.93
+  [base-norm] P=33.88 R=40.99 F1=37.10 AUC=78.55 AP=32.33 | point F1=23.03 AUC=78.44
+  expl[base-norm]: SHAP=40.8/-4.2 IG=41.5/-479.2 GradxInput=42.4/-113.3 Error=42.9/26.4 Random=27.4/-1.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=41.43 R=57.49 F1=48.16 AUC=84.94 AP=40.01 | point F1=22.31 AUC=83.09
+  [masked-norm] P=34.72 R=55.71 F1=42.78 AUC=84.11 AP=38.48 | point F1=22.20 AUC=81.06
+  expl[masked-norm]: SHAP=36.1/-9.6 IG=49.9/-4.4 GradxInput=48.9/-40.7 Error=45.2/-29.3 Random=29.8/-9.9  (HitRate@100 / median deletion@3)
+  machine-1-4 done in 19.5 min (total 77.8 min)
+### machine-1-5
+    base epoch 1/40 loss 0.283672 (9s)
+    base epoch 11/40 loss 0.020266 (97s)
+    base epoch 21/40 loss 0.008093 (197s)
+    base epoch 31/40 loss 0.002770 (275s)
+    base epoch 40/40 loss 0.000817 (338s)
+    masked epoch 1/40 loss 0.391371 (7s)
+    masked epoch 11/40 loss 0.147496 (90s)
+    masked epoch 21/40 loss 0.110385 (187s)
+    masked epoch 31/40 loss 0.100983 (287s)
+    masked epoch 40/40 loss 0.089661 (374s)
+  [base-raw] P=97.75 R=54.73 F1=70.17 AUC=95.55 AP=70.17 | point F1=17.04 AUC=91.87
+  [base-norm] P=97.32 R=54.85 F1=70.16 AUC=95.92 AP=71.42 | point F1=16.85 AUC=92.07
+  expl[base-norm]: SHAP=85.7/99.1 IG=85.3/99.1 GradxInput=83.1/99.1 Error=67.8/99.1 Random=32.1/0.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=96.89 R=54.98 F1=70.15 AUC=95.90 AP=70.11 | point F1=16.73 AUC=92.18
+  [masked-norm] P=96.85 R=54.35 F1=69.63 AUC=97.03 AP=74.13 | point F1=15.70 AUC=93.44
+  expl[masked-norm]: SHAP=86.6/98.6 IG=86.7/98.6 GradxInput=87.5/98.6 Error=72.6/98.6 Random=32.0/0.1  (HitRate@100 / median deletion@3)
+  machine-1-5 done in 15.1 min (total 92.9 min)
+### machine-1-6
+    base epoch 1/40 loss 0.347120 (10s)
+    base epoch 11/40 loss 0.038264 (87s)
+    base epoch 21/40 loss 0.017973 (157s)
+    base epoch 31/40 loss 0.006357 (243s)
+    base epoch 40/40 loss 0.001721 (330s)
+    masked epoch 1/40 loss 0.450960 (10s)
+    masked epoch 11/40 loss 0.172289 (108s)
+    masked epoch 21/40 loss 0.140291 (205s)
+    masked epoch 31/40 loss 0.123906 (294s)
+    masked epoch 40/40 loss 0.106319 (376s)
+  [base-raw] P=98.52 R=53.70 F1=69.51 AUC=77.67 AP=73.86 | point F1=91.05 AUC=94.22
+  [base-norm] P=98.52 R=50.90 F1=67.12 AUC=76.32 AP=72.09 | point F1=89.65 AUC=92.75
+  expl[base-norm]: SHAP=62.5/90.3 IG=64.9/90.3 GradxInput=49.2/90.3 Error=50.8/87.6 Random=35.2/3.1  (HitRate@100 / median deletion@3)
+  [masked-raw] P=85.51 R=58.22 F1=69.27 AUC=80.37 AP=76.91 | point F1=90.41 AUC=93.65
+  [masked-norm] P=93.35 R=55.29 F1=69.44 AUC=81.85 AP=77.54 | point F1=89.42 AUC=94.72
+  expl[masked-norm]: SHAP=49.7/54.0 IG=49.3/54.0 GradxInput=44.9/54.0 Error=40.0/53.1 Random=26.2/-1.8  (HitRate@100 / median deletion@3)
+  machine-1-6 done in 13.8 min (total 106.7 min)
+### machine-1-7
+    base epoch 1/40 loss 0.476590 (6s)
+    base epoch 11/40 loss 0.084412 (78s)
+    base epoch 21/40 loss 0.021011 (166s)
+    base epoch 31/40 loss 0.004629 (264s)
+    base epoch 40/40 loss 0.001365 (350s)
+    masked epoch 1/40 loss 0.523091 (10s)
+    masked epoch 11/40 loss 0.201816 (107s)
+    masked epoch 21/40 loss 0.147407 (196s)
+    masked epoch 31/40 loss 0.115093 (293s)
+    masked epoch 40/40 loss 0.103729 (377s)
+  [base-raw] P=89.50 R=67.23 F1=76.78 AUC=95.52 AP=85.09 | point F1=64.35 AUC=93.65
+  [base-norm] P=89.40 R=67.45 F1=76.89 AUC=95.27 AP=84.67 | point F1=64.30 AUC=93.72
+  expl[base-norm]: SHAP=70.8/-100.8 IG=73.6/-282.3 GradxInput=73.5/-94.4 Error=68.7/20.0 Random=33.1/-23.5  (HitRate@100 / median deletion@3)
+  [masked-raw] P=78.11 R=72.67 F1=75.29 AUC=94.81 AP=84.65 | point F1=65.74 AUC=92.95
+  [masked-norm] P=75.45 R=80.34 F1=77.82 AUC=95.36 AP=87.34 | point F1=65.27 AUC=92.77
+  expl[masked-norm]: SHAP=79.8/-75.4 IG=82.5/-84.3 GradxInput=80.8/-68.7 Error=75.5/-35.9 Random=32.7/-12.7  (HitRate@100 / median deletion@3)
+  machine-1-7 done in 20.4 min (total 127.1 min)
+### machine-1-8
+    base epoch 1/40 loss 0.271050 (10s)
+    base epoch 11/40 loss 0.010978 (109s)
+    base epoch 21/40 loss 0.002600 (220s)
+    base epoch 31/40 loss 0.000779 (311s)
+    base epoch 40/40 loss 0.000380 (393s)
+    masked epoch 1/40 loss 0.369793 (10s)
+    masked epoch 11/40 loss 0.137683 (118s)
+    masked epoch 21/40 loss 0.096618 (227s)
+    masked epoch 31/40 loss 0.085622 (331s)
+    masked epoch 40/40 loss 0.076846 (416s)
+  [base-raw] P=29.43 R=50.39 F1=37.16 AUC=69.65 AP=38.22 | point F1=34.47 AUC=63.81
+  [base-norm] P=25.12 R=64.62 F1=36.18 AUC=69.19 AP=37.35 | point F1=33.06 AUC=63.27
+  expl[base-norm]: SHAP=29.1/-428.3 IG=28.4/-438.0 GradxInput=34.5/-29.2 Error=34.4/93.7 Random=14.2/-49.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=34.64 R=53.03 F1=41.91 AUC=74.03 AP=42.43 | point F1=37.63 AUC=68.56
+  [masked-norm] P=23.63 R=41.88 F1=30.21 AUC=63.46 AP=28.54 | point F1=33.11 AUC=58.35
+  expl[masked-norm]: SHAP=37.5/54.8 IG=34.5/54.8 GradxInput=34.7/53.9 Error=33.0/58.5 Random=13.1/-10.3  (HitRate@100 / median deletion@3)
+  machine-1-8 done in 19.7 min (total 146.8 min)
+### machine-2-1
+    base epoch 1/40 loss 0.374098 (10s)
+    base epoch 11/40 loss 0.042156 (109s)
+    base epoch 21/40 loss 0.013988 (205s)
+    base epoch 31/40 loss 0.003406 (302s)
+    base epoch 40/40 loss 0.000767 (380s)
+    masked epoch 1/40 loss 0.513250 (8s)
+    masked epoch 11/40 loss 0.200725 (106s)
+    masked epoch 21/40 loss 0.167100 (183s)
+    masked epoch 31/40 loss 0.151886 (254s)
+    masked epoch 40/40 loss 0.131059 (317s)
+  [base-raw] P=59.68 R=62.72 F1=61.16 AUC=91.79 AP=69.69 | point F1=43.19 AUC=87.91
+  [base-norm] P=55.53 R=73.99 F1=63.44 AUC=92.16 AP=69.02 | point F1=40.58 AUC=88.06
+  expl[base-norm]: SHAP=47.3/36.6 IG=49.1/46.9 GradxInput=43.6/68.1 Error=46.2/79.5 Random=21.0/-4.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=44.49 R=77.98 F1=56.65 AUC=88.44 AP=61.70 | point F1=34.42 AUC=81.61
+  [masked-norm] P=54.66 R=70.21 F1=61.46 AUC=89.77 AP=64.43 | point F1=34.49 AUC=83.19
+  expl[masked-norm]: SHAP=40.5/23.9 IG=39.9/31.1 GradxInput=43.3/19.2 Error=47.7/27.1 Random=20.6/-11.1  (HitRate@100 / median deletion@3)
+  machine-2-1 done in 19.5 min (total 166.4 min)
+### machine-2-2
+    base epoch 1/40 loss 0.311429 (3s)
+    base epoch 11/40 loss 0.020317 (42s)
+    base epoch 21/40 loss 0.003409 (80s)
+    base epoch 31/40 loss 0.000540 (120s)
+    base epoch 40/40 loss 0.000270 (161s)
+    masked epoch 1/40 loss 0.439441 (4s)
+    masked epoch 11/40 loss 0.165929 (50s)
+    masked epoch 21/40 loss 0.144995 (96s)
+    masked epoch 31/40 loss 0.126929 (129s)
+    masked epoch 40/40 loss 0.118259 (166s)
+  [base-raw] P=49.09 R=83.73 F1=61.89 AUC=88.73 AP=53.08 | point F1=46.69 AUC=81.56
+  [base-norm] P=46.26 R=84.45 F1=59.77 AUC=87.68 AP=51.00 | point F1=44.68 AUC=80.32
+  expl[base-norm]: SHAP=52.9/89.8 IG=54.2/89.5 GradxInput=60.2/90.1 Error=57.3/96.6 Random=19.5/-0.5  (HitRate@100 / median deletion@3)
+  [masked-raw] P=52.60 R=73.13 F1=61.19 AUC=86.85 AP=51.93 | point F1=43.77 AUC=79.28
+  [masked-norm] P=54.21 R=64.74 F1=59.01 AUC=85.64 AP=51.45 | point F1=41.43 AUC=77.71
+  expl[masked-norm]: SHAP=59.1/83.4 IG=58.5/81.7 GradxInput=57.3/82.8 Error=54.9/84.4 Random=19.5/-0.0  (HitRate@100 / median deletion@3)
+  machine-2-2 done in 7.1 min (total 173.4 min)
+### machine-2-3
+    base epoch 1/40 loss 0.489445 (4s)
+    base epoch 11/40 loss 0.099721 (47s)
+    base epoch 21/40 loss 0.022919 (94s)
+    base epoch 31/40 loss 0.005127 (125s)
+    base epoch 40/40 loss 0.001456 (163s)
+    masked epoch 1/40 loss 0.564615 (6s)
+    masked epoch 11/40 loss 0.206791 (50s)
+    masked epoch 21/40 loss 0.129445 (96s)
+    masked epoch 31/40 loss 0.096630 (141s)
+    masked epoch 40/40 loss 0.076403 (181s)
+  [base-raw] P=88.77 R=75.38 F1=81.53 AUC=96.99 AP=86.40 | point F1=31.10 AUC=93.23
+  [base-norm] P=83.81 R=79.35 F1=81.52 AUC=97.14 AP=86.34 | point F1=31.05 AUC=93.16
+  expl[base-norm]: SHAP=76.8/-123.8 IG=81.4/-288.0 GradxInput=80.5/-24.6 Error=79.3/-4.2 Random=27.4/-12.7  (HitRate@100 / median deletion@3)
+  [masked-raw] P=68.15 R=79.19 F1=73.25 AUC=96.51 AP=78.55 | point F1=24.19 AUC=91.60
+  [masked-norm] P=77.95 R=72.99 F1=75.39 AUC=96.09 AP=80.74 | point F1=29.38 AUC=92.69
+  expl[masked-norm]: SHAP=85.0/-124.8 IG=85.7/-133.9 GradxInput=78.0/-83.1 Error=77.4/-77.1 Random=27.9/-6.0  (HitRate@100 / median deletion@3)
+  machine-2-3 done in 6.8 min (total 180.3 min)
+### machine-2-4
+    base epoch 1/40 loss 0.295743 (3s)
+    base epoch 11/40 loss 0.035859 (32s)
+    base epoch 21/40 loss 0.009095 (89s)
+    base epoch 31/40 loss 0.002286 (113s)
+    base epoch 40/40 loss 0.000761 (154s)
+    masked epoch 1/40 loss 0.396434 (4s)
+    masked epoch 11/40 loss 0.169295 (49s)
+    masked epoch 21/40 loss 0.111408 (94s)
+    masked epoch 31/40 loss 0.095133 (139s)
+    masked epoch 40/40 loss 0.083836 (178s)
+  [base-raw] P=26.72 R=74.82 F1=39.38 AUC=72.77 AP=40.75 | point F1=38.73 AUC=75.80
+  [base-norm] P=27.45 R=71.69 F1=39.70 AUC=72.01 AP=37.49 | point F1=36.34 AUC=75.57
+  expl[base-norm]: SHAP=33.3/-313.9 IG=33.9/-316.2 GradxInput=32.5/-604.1 Error=29.7/-492.7 Random=16.9/-428.3  (HitRate@100 / median deletion@3)
+  [masked-raw] P=27.62 R=70.79 F1=39.74 AUC=69.30 AP=32.64 | point F1=36.18 AUC=78.06
+  [masked-norm] P=21.69 R=67.72 F1=32.86 AUC=64.77 AP=31.04 | point F1=36.12 AUC=73.81
+  expl[masked-norm]: SHAP=40.0/3.9 IG=38.9/3.9 GradxInput=34.6/-1.8 Error=35.4/28.8 Random=17.0/-37.8  (HitRate@100 / median deletion@3)
+  machine-2-4 done in 7.4 min (total 187.6 min)
+### machine-2-5
+    base epoch 1/40 loss 0.368349 (5s)
+    base epoch 11/40 loss 0.071404 (51s)
+    base epoch 21/40 loss 0.025988 (97s)
+    base epoch 31/40 loss 0.008154 (141s)
+    base epoch 40/40 loss 0.001972 (169s)
+    masked epoch 1/40 loss 0.441985 (3s)
+    masked epoch 11/40 loss 0.159679 (47s)
+    masked epoch 21/40 loss 0.117416 (82s)
+    masked epoch 31/40 loss 0.083552 (126s)
+    masked epoch 40/40 loss 0.070086 (167s)
+  [base-raw] P=87.16 R=85.54 F1=86.35 AUC=96.17 AP=86.71 | point F1=41.17 AUC=89.96
+  [base-norm] P=87.88 R=83.69 F1=85.73 AUC=96.30 AP=86.12 | point F1=39.69 AUC=89.69
+  expl[base-norm]: SHAP=85.9/56.1 IG=84.9/55.8 GradxInput=86.1/75.4 Error=78.2/95.6 Random=16.2/-7.3  (HitRate@100 / median deletion@3)
+  [masked-raw] P=82.56 R=83.99 F1=83.27 AUC=96.86 AP=85.58 | point F1=42.95 AUC=92.52
+  [masked-norm] P=87.66 R=86.90 F1=87.28 AUC=97.16 AP=87.57 | point F1=45.58 AUC=92.35
+  expl[masked-norm]: SHAP=80.6/-8.5 IG=80.2/1.4 GradxInput=78.3/52.2 Error=73.3/-57.8 Random=15.2/-10.1  (HitRate@100 / median deletion@3)
+  machine-2-5 done in 7.7 min (total 195.3 min)
+### machine-2-6
+    base epoch 1/40 loss 0.212676 (8s)
+    base epoch 11/40 loss 0.022951 (58s)
+    base epoch 21/40 loss 0.006579 (122s)
+    base epoch 31/40 loss 0.001445 (187s)
+    base epoch 40/40 loss 0.000616 (244s)
+    masked epoch 1/40 loss 0.278756 (6s)
+    masked epoch 11/40 loss 0.083858 (56s)
+    masked epoch 21/40 loss 0.062005 (125s)
+    masked epoch 31/40 loss 0.049578 (190s)
+    masked epoch 40/40 loss 0.043207 (247s)
+  [base-raw] P=100.00 R=26.14 F1=41.44 AUC=90.73 AP=45.50 | point F1=29.57 AUC=85.40
+  [base-norm] P=100.00 R=27.21 F1=42.78 AUC=91.05 AP=44.98 | point F1=30.54 AUC=85.49
+  expl[base-norm]: SHAP=82.8/99.0 IG=83.8/99.0 GradxInput=84.5/99.0 Error=75.7/99.0 Random=52.3/0.4  (HitRate@100 / median deletion@3)
+  [masked-raw] P=41.47 R=43.80 F1=42.60 AUC=90.91 AP=44.03 | point F1=29.09 AUC=86.43
+  [masked-norm] P=99.03 R=27.30 F1=42.80 AUC=89.97 AP=41.89 | point F1=30.83 AUC=85.14
+  expl[masked-norm]: SHAP=85.8/96.0 IG=86.3/96.0 GradxInput=86.7/96.0 Error=86.8/96.0 Random=52.3/1.1  (HitRate@100 / median deletion@3)
+  machine-2-6 done in 8.6 min (total 203.9 min)
+### machine-2-7
+    base epoch 1/40 loss 0.334947 (6s)
+    base epoch 11/40 loss 0.038496 (57s)
+    base epoch 21/40 loss 0.017464 (95s)
+    base epoch 31/40 loss 0.006083 (147s)
+    base epoch 40/40 loss 0.001477 (190s)
+    masked epoch 1/40 loss 0.393919 (5s)
+    masked epoch 11/40 loss 0.124206 (58s)
+    masked epoch 21/40 loss 0.089471 (112s)
+    masked epoch 31/40 loss 0.082515 (168s)
+    masked epoch 40/40 loss 0.073459 (216s)
+  [base-raw] P=81.80 R=38.26 F1=52.13 AUC=82.24 AP=53.19 | point F1=74.09 AUC=91.29
+  [base-norm] P=78.09 R=37.92 F1=51.05 AUC=86.28 AP=56.07 | point F1=75.50 AUC=92.89
+  expl[base-norm]: SHAP=69.7/56.2 IG=79.4/-20.6 GradxInput=79.5/62.2 Error=72.9/62.8 Random=20.2/-8.5  (HitRate@100 / median deletion@3)
+  [masked-raw] P=52.34 R=36.46 F1=42.98 AUC=78.06 AP=48.06 | point F1=73.90 AUC=91.71
+  [masked-norm] P=65.68 R=33.46 F1=44.33 AUC=74.76 AP=46.81 | point F1=75.59 AUC=90.46
+  expl[masked-norm]: SHAP=83.5/52.6 IG=82.1/52.6 GradxInput=76.5/50.8 Error=72.5/52.6 Random=22.4/-1.9  (HitRate@100 / median deletion@3)
+  machine-2-7 done in 7.3 min (total 211.2 min)
+### machine-2-8
+    base epoch 1/40 loss 0.260860 (4s)
+    base epoch 11/40 loss 0.006356 (40s)
+    base epoch 21/40 loss 0.001478 (98s)
+    base epoch 31/40 loss 0.000472 (139s)
+    base epoch 40/40 loss 0.000225 (186s)
+    masked epoch 1/40 loss 0.338568 (5s)
+    masked epoch 11/40 loss 0.111639 (59s)
+    masked epoch 21/40 loss 0.095255 (113s)
+    masked epoch 31/40 loss 0.088106 (165s)
+    masked epoch 40/40 loss 0.081637 (207s)
+  [base-raw] P=100.00 R=98.08 F1=99.03 AUC=99.09 AP=98.12 | point F1=83.38 AUC=98.44
+  [base-norm] P=100.00 R=98.08 F1=99.03 AUC=99.09 AP=98.12 | point F1=83.24 AUC=98.42
+  expl[base-norm]: SHAP=99.7/88.4 IG=99.7/88.4 GradxInput=99.7/88.4 Error=98.5/88.4 Random=89.7/0.4  (HitRate@100 / median deletion@3)
+  [masked-raw] P=100.00 R=98.08 F1=99.03 AUC=99.22 AP=98.13 | point F1=83.38 AUC=98.66
+  [masked-norm] P=100.00 R=96.92 F1=98.44 AUC=98.93 AP=97.31 | point F1=82.94 AUC=98.20
+  expl[masked-norm]: SHAP=99.7/82.7 IG=99.7/82.7 GradxInput=99.7/82.7 Error=99.7/82.7 Random=89.7/2.8  (HitRate@100 / median deletion@3)
+  machine-2-8 done in 6.8 min (total 218.0 min)
+### machine-2-9
+    base epoch 1/40 loss 0.315842 (4s)
+    base epoch 11/40 loss 0.052740 (55s)
+    base epoch 21/40 loss 0.021144 (120s)
+    base epoch 31/40 loss 0.005704 (183s)
+    base epoch 40/40 loss 0.001053 (238s)
+    masked epoch 1/40 loss 0.426475 (6s)
+    masked epoch 11/40 loss 0.189451 (68s)
+    masked epoch 21/40 loss 0.179963 (123s)
+    masked epoch 31/40 loss 0.152697 (167s)
+    masked epoch 40/40 loss 0.141844 (229s)
+  [base-raw] P=73.94 R=84.66 F1=78.94 AUC=98.11 AP=88.04 | point F1=73.45 AUC=96.91
+  [base-norm] P=92.56 R=76.65 F1=83.86 AUC=98.55 AP=91.45 | point F1=75.18 AUC=97.26
+  expl[base-norm]: SHAP=67.1/99.8 IG=66.2/99.8 GradxInput=65.1/99.9 Error=63.0/99.8 Random=31.2/0.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=69.79 R=82.55 F1=75.63 AUC=97.56 AP=86.33 | point F1=72.43 AUC=96.32
+  [masked-norm] P=77.22 R=93.59 F1=84.62 AUC=98.70 AP=92.07 | point F1=74.42 AUC=97.44
+  expl[masked-norm]: SHAP=68.4/99.9 IG=68.6/99.9 GradxInput=66.2/99.8 Error=60.7/99.9 Random=27.6/-0.0  (HitRate@100 / median deletion@3)
+  machine-2-9 done in 8.9 min (total 226.9 min)
+### machine-3-1
+    base epoch 1/40 loss 0.212296 (6s)
+    base epoch 11/40 loss 0.018644 (68s)
+    base epoch 21/40 loss 0.004036 (130s)
+    base epoch 31/40 loss 0.000496 (188s)
+    base epoch 40/40 loss 0.000183 (224s)
+    masked epoch 1/40 loss 0.331000 (4s)
+    masked epoch 11/40 loss 0.114698 (72s)
+    masked epoch 21/40 loss 0.097220 (133s)
+    masked epoch 31/40 loss 0.080935 (195s)
+    masked epoch 40/40 loss 0.076152 (252s)
+  [base-raw] P=68.67 R=66.62 F1=67.63 AUC=92.20 AP=68.92 | point F1=55.67 AUC=91.62
+  [base-norm] P=99.69 R=45.31 F1=62.30 AUC=90.37 AP=56.10 | point F1=48.50 AUC=89.78
+  expl[base-norm]: SHAP=65.1/99.9 IG=65.1/99.9 GradxInput=65.4/99.9 Error=46.2/99.9 Random=28.5/0.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=88.30 R=64.35 F1=74.45 AUC=92.32 AP=71.58 | point F1=59.83 AUC=92.10
+  [masked-norm] P=99.07 R=45.45 F1=62.32 AUC=85.57 AP=50.41 | point F1=48.50 AUC=83.52
+  expl[masked-norm]: SHAP=59.4/99.8 IG=61.3/99.8 GradxInput=65.6/99.7 Error=52.5/99.8 Random=28.5/-0.0  (HitRate@100 / median deletion@3)
+  machine-3-1 done in 8.4 min (total 235.3 min)
+### machine-3-2
+    base epoch 1/40 loss 0.390315 (4s)
+    base epoch 11/40 loss 0.050740 (37s)
+    base epoch 21/40 loss 0.016312 (92s)
+    base epoch 31/40 loss 0.004074 (139s)
+    base epoch 40/40 loss 0.000739 (184s)
+    masked epoch 1/40 loss 0.506310 (5s)
+    masked epoch 11/40 loss 0.189565 (57s)
+    masked epoch 21/40 loss 0.142673 (109s)
+    masked epoch 31/40 loss 0.117603 (161s)
+    masked epoch 40/40 loss 0.102193 (195s)
+  [base-raw] P=60.03 R=39.89 F1=47.93 AUC=78.10 AP=45.64 | point F1=25.78 AUC=72.66
+  [base-norm] P=61.69 R=35.83 F1=45.33 AUC=74.73 AP=40.43 | point F1=24.32 AUC=65.26
+  expl[base-norm]: SHAP=39.0/-60.8 IG=31.7/1.5 GradxInput=50.2/56.2 Error=39.5/37.1 Random=6.6/-98.5  (HitRate@100 / median deletion@3)
+  [masked-raw] P=44.30 R=24.48 F1=31.54 AUC=61.72 AP=29.37 | point F1=12.85 AUC=49.80
+  [masked-norm] P=30.14 R=36.52 F1=33.03 AUC=71.80 AP=30.50 | point F1=15.94 AUC=66.75
+  expl[masked-norm]: SHAP=57.7/-1.9 IG=51.7/-5.9 GradxInput=55.1/4.0 Error=44.2/-7.1 Random=10.0/-25.2  (HitRate@100 / median deletion@3)
+  machine-3-2 done in 6.8 min (total 242.1 min)
+### machine-3-3
+    base epoch 1/40 loss 0.393776 (7s)
+    base epoch 11/40 loss 0.091159 (62s)
+    base epoch 21/40 loss 0.043584 (89s)
+    base epoch 31/40 loss 0.014769 (118s)
+    base epoch 40/40 loss 0.003213 (143s)
+    masked epoch 1/40 loss 0.469915 (3s)
+    masked epoch 11/40 loss 0.185097 (31s)
+    masked epoch 21/40 loss 0.147219 (61s)
+    masked epoch 31/40 loss 0.132140 (91s)
+    masked epoch 40/40 loss 0.117333 (118s)
+  [base-raw] P=25.46 R=81.91 F1=38.85 AUC=77.48 AP=29.86 | point F1=11.94 AUC=75.30
+  [base-norm] P=25.90 R=84.59 F1=39.66 AUC=77.77 AP=29.91 | point F1=11.08 AUC=74.65
+  expl[base-norm]: SHAP=62.5/43.9 IG=57.1/-736.5 GradxInput=55.0/-7233.0 Error=47.8/-98.1 Random=16.2/-379.1  (HitRate@100 / median deletion@3)
+  [masked-raw] P=31.05 R=37.93 F1=34.15 AUC=67.37 AP=28.53 | point F1=15.48 AUC=79.26
+  [masked-norm] P=36.33 R=45.79 F1=40.51 AUC=73.83 AP=34.91 | point F1=20.59 AUC=84.94
+  expl[masked-norm]: SHAP=63.2/-30.2 IG=62.0/-5.4 GradxInput=56.6/-76.8 Error=56.8/33.2 Random=21.0/-48.1  (HitRate@100 / median deletion@3)
+  machine-3-3 done in 4.8 min (total 246.9 min)
+### machine-3-4
+    base epoch 1/40 loss 0.274903 (2s)
+    base epoch 11/40 loss 0.015212 (30s)
+    base epoch 21/40 loss 0.003340 (58s)
+    base epoch 31/40 loss 0.000613 (88s)
+    base epoch 40/40 loss 0.000275 (113s)
+    masked epoch 1/40 loss 0.407158 (2s)
+    masked epoch 11/40 loss 0.131033 (31s)
+    masked epoch 21/40 loss 0.111676 (60s)
+    masked epoch 31/40 loss 0.098087 (89s)
+    masked epoch 40/40 loss 0.087401 (116s)
+  [base-raw] P=98.34 R=56.81 F1=72.02 AUC=81.38 AP=66.49 | point F1=87.96 AUC=91.63
+  [base-norm] P=98.92 R=56.92 F1=72.26 AUC=80.79 AP=65.14 | point F1=86.81 AUC=91.29
+  expl[base-norm]: SHAP=26.9/100.0 IG=25.6/100.0 GradxInput=25.6/100.0 Error=24.4/100.0 Random=15.6/0.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=98.43 R=56.81 F1=72.04 AUC=81.16 AP=66.78 | point F1=87.96 AUC=91.58
+  [masked-norm] P=92.72 R=56.13 F1=69.93 AUC=78.95 AP=62.72 | point F1=82.79 AUC=88.76
+  expl[masked-norm]: SHAP=26.2/100.0 IG=26.2/100.0 GradxInput=25.6/100.0 Error=26.2/100.0 Random=15.6/0.0  (HitRate@100 / median deletion@3)
+  machine-3-4 done in 4.0 min (total 250.9 min)
+### machine-3-5
+    base epoch 1/40 loss 0.313784 (3s)
+    base epoch 11/40 loss 0.037716 (31s)
+    base epoch 21/40 loss 0.015961 (59s)
+    base epoch 31/40 loss 0.005500 (87s)
+    base epoch 40/40 loss 0.001682 (111s)
+    masked epoch 1/40 loss 0.436276 (3s)
+    masked epoch 11/40 loss 0.188405 (32s)
+    masked epoch 21/40 loss 0.141513 (60s)
+    masked epoch 31/40 loss 0.126005 (89s)
+    masked epoch 40/40 loss 0.125897 (116s)
+  [base-raw] P=86.86 R=44.95 F1=59.24 AUC=81.82 AP=52.62 | point F1=47.04 AUC=78.22
+  [base-norm] P=98.10 R=23.83 F1=38.34 AUC=76.76 AP=33.50 | point F1=49.26 AUC=77.55
+  expl[base-norm]: SHAP=69.9/99.7 IG=70.1/99.7 GradxInput=70.4/99.7 Error=64.5/99.7 Random=33.2/0.2  (HitRate@100 / median deletion@3)
+  [masked-raw] P=59.30 R=50.10 F1=54.31 AUC=78.03 AP=49.46 | point F1=46.01 AUC=74.12
+  [masked-norm] P=98.18 R=24.95 F1=39.79 AUC=76.31 AP=34.13 | point F1=50.56 AUC=77.87
+  expl[masked-norm]: SHAP=71.0/99.3 IG=71.2/99.3 GradxInput=69.2/99.3 Error=72.8/99.4 Random=33.2/0.4  (HitRate@100 / median deletion@3)
+  machine-3-5 done in 4.0 min (total 254.8 min)
+### machine-3-6
+    base epoch 1/40 loss 0.202252 (4s)
+    base epoch 11/40 loss 0.006720 (37s)
+    base epoch 21/40 loss 0.001017 (70s)
+    base epoch 31/40 loss 0.000399 (105s)
+    base epoch 40/40 loss 0.000221 (134s)
+    masked epoch 1/40 loss 0.269539 (4s)
+    masked epoch 11/40 loss 0.085563 (39s)
+    masked epoch 21/40 loss 0.062698 (74s)
+    masked epoch 31/40 loss 0.057138 (109s)
+    masked epoch 40/40 loss 0.050538 (139s)
+  [base-raw] P=99.23 R=84.98 F1=91.55 AUC=99.19 AP=95.67 | point F1=63.53 AUC=97.08
+  [base-norm] P=99.38 R=83.75 F1=90.90 AUC=99.01 AP=94.34 | point F1=63.04 AUC=96.97
+  expl[base-norm]: SHAP=54.0/99.8 IG=55.2/99.8 GradxInput=53.9/99.8 Error=56.5/99.9 Random=22.8/0.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=96.79 R=87.03 F1=91.65 AUC=99.06 AP=95.58 | point F1=66.58 AUC=97.22
+  [masked-norm] P=99.04 R=72.58 F1=83.77 AUC=98.78 AP=92.01 | point F1=63.38 AUC=96.88
+  expl[masked-norm]: SHAP=48.6/95.1 IG=49.7/95.1 GradxInput=46.6/94.0 Error=50.1/93.6 Random=26.1/1.2  (HitRate@100 / median deletion@3)
+  machine-3-6 done in 5.0 min (total 259.8 min)
+### machine-3-7
+    base epoch 1/40 loss 0.349635 (3s)
+    base epoch 11/40 loss 0.072195 (37s)
+    base epoch 21/40 loss 0.024216 (71s)
+    base epoch 31/40 loss 0.006801 (105s)
+    base epoch 40/40 loss 0.001602 (135s)
+    masked epoch 1/40 loss 0.447545 (4s)
+    masked epoch 11/40 loss 0.240965 (39s)
+    masked epoch 21/40 loss 0.177004 (74s)
+    masked epoch 31/40 loss 0.138301 (109s)
+    masked epoch 40/40 loss 0.120813 (140s)
+  [base-raw] P=58.88 R=39.61 F1=47.36 AUC=85.31 AP=44.77 | point F1=48.71 AUC=83.25
+  [base-norm] P=45.31 R=56.19 F1=50.17 AUC=85.58 AP=46.40 | point F1=46.75 AUC=83.11
+  expl[base-norm]: SHAP=67.6/100.0 IG=66.1/100.0 GradxInput=67.0/100.0 Error=66.9/100.0 Random=61.8/0.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=100.00 R=27.02 F1=42.54 AUC=75.30 AP=31.83 | point F1=47.45 AUC=76.98
+  [masked-norm] P=99.31 R=15.50 F1=26.82 AUC=76.72 AP=22.93 | point F1=49.74 AUC=78.23
+  expl[masked-norm]: SHAP=83.6/99.0 IG=85.7/99.0 GradxInput=84.6/99.1 Error=88.9/99.1 Random=74.6/0.0  (HitRate@100 / median deletion@3)
+  machine-3-7 done in 4.7 min (total 264.6 min)
+### machine-3-8
+    base epoch 1/40 loss 0.327079 (3s)
+    base epoch 11/40 loss 0.076946 (37s)
+    base epoch 21/40 loss 0.032876 (71s)
+    base epoch 31/40 loss 0.010279 (104s)
+    base epoch 40/40 loss 0.002357 (134s)
+    masked epoch 1/40 loss 0.403000 (4s)
+    masked epoch 11/40 loss 0.191369 (38s)
+    masked epoch 21/40 loss 0.174442 (73s)
+    masked epoch 31/40 loss 0.148778 (103s)
+    masked epoch 40/40 loss 0.128206 (134s)
+  [base-raw] P=72.36 R=60.76 F1=66.06 AUC=90.88 AP=65.05 | point F1=51.56 AUC=87.84
+  [base-norm] P=78.40 R=62.44 F1=69.52 AUC=91.23 AP=66.81 | point F1=53.24 AUC=88.14
+  expl[base-norm]: SHAP=65.5/60.3 IG=66.8/60.3 GradxInput=66.4/80.4 Error=62.5/77.6 Random=25.2/-0.5  (HitRate@100 / median deletion@3)
+  [masked-raw] P=79.47 R=34.86 F1=48.46 AUC=87.61 AP=50.84 | point F1=36.79 AUC=83.96
+  [masked-norm] P=84.04 R=51.20 F1=63.63 AUC=90.33 AP=63.73 | point F1=51.27 AUC=87.62
+  expl[masked-norm]: SHAP=62.2/68.7 IG=62.1/68.7 GradxInput=59.8/66.5 Error=60.4/53.7 Random=25.2/-0.2  (HitRate@100 / median deletion@3)
+  machine-3-8 done in 4.8 min (total 269.4 min)
+### machine-3-9
+    base epoch 1/40 loss 0.194830 (3s)
+    base epoch 11/40 loss 0.017258 (36s)
+    base epoch 21/40 loss 0.003673 (70s)
+    base epoch 31/40 loss 0.000422 (105s)
+    base epoch 40/40 loss 0.000183 (137s)
+    masked epoch 1/40 loss 0.289848 (3s)
+    masked epoch 11/40 loss 0.102331 (34s)
+    masked epoch 21/40 loss 0.082526 (66s)
+    masked epoch 31/40 loss 0.071938 (98s)
+    masked epoch 40/40 loss 0.064004 (127s)
+  [base-raw] P=100.00 R=41.92 F1=59.07 AUC=87.95 AP=51.62 | point F1=43.96 AUC=82.41
+  [base-norm] P=100.00 R=41.92 F1=59.07 AUC=87.84 AP=51.80 | point F1=43.96 AUC=82.40
+  expl[base-norm]: SHAP=80.1/99.9 IG=81.1/99.9 GradxInput=79.9/99.9 Error=71.2/100.0 Random=38.1/0.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=95.61 R=62.37 F1=75.50 AUC=90.13 AP=69.19 | point F1=50.42 AUC=85.37
+  [masked-norm] P=99.66 R=42.49 F1=59.58 AUC=83.05 AP=46.53 | point F1=43.96 AUC=77.12
+  expl[masked-norm]: SHAP=75.8/99.9 IG=80.7/99.9 GradxInput=82.5/99.9 Error=76.5/99.9 Random=38.1/0.0  (HitRate@100 / median deletion@3)
+  machine-3-9 done in 4.6 min (total 273.9 min)
+### machine-3-10
+    base epoch 1/40 loss 0.277642 (2s)
+    base epoch 11/40 loss 0.038029 (27s)
+    base epoch 21/40 loss 0.007663 (55s)
+    base epoch 31/40 loss 0.001364 (80s)
+    base epoch 40/40 loss 0.000499 (102s)
+    masked epoch 1/40 loss 0.344092 (3s)
+    masked epoch 11/40 loss 0.120876 (28s)
+    masked epoch 21/40 loss 0.090058 (53s)
+    masked epoch 31/40 loss 0.078663 (79s)
+    masked epoch 40/40 loss 0.071406 (103s)
+  [base-raw] P=96.54 R=38.22 F1=54.76 AUC=68.25 AP=42.46 | point F1=60.70 AUC=79.89
+  [base-norm] P=96.55 R=38.35 F1=54.89 AUC=68.66 AP=42.61 | point F1=60.68 AUC=80.63
+  expl[base-norm]: SHAP=75.0/72.1 IG=79.8/72.1 GradxInput=79.2/72.1 Error=80.7/7.2 Random=36.0/-16.3  (HitRate@100 / median deletion@3)
+  [masked-raw] P=77.81 R=47.77 F1=59.20 AUC=72.15 AP=50.88 | point F1=59.93 AUC=84.35
+  [masked-norm] P=98.57 R=32.52 F1=48.90 AUC=71.13 AP=45.91 | point F1=63.40 AUC=83.91
+  expl[masked-norm]: SHAP=80.2/-165.0 IG=80.7/-165.0 GradxInput=80.9/-175.4 Error=81.0/-345.0 Random=40.7/-5.9  (HitRate@100 / median deletion@3)
+  machine-3-10 done in 3.6 min (total 277.5 min)
+### machine-3-11
+    base epoch 1/40 loss 0.280373 (3s)
+    base epoch 11/40 loss 0.081972 (33s)
+    base epoch 21/40 loss 0.030942 (63s)
+    base epoch 31/40 loss 0.008813 (93s)
+    base epoch 40/40 loss 0.002096 (120s)
+    masked epoch 1/40 loss 0.399033 (3s)
+    masked epoch 11/40 loss 0.238450 (33s)
+    masked epoch 21/40 loss 0.211422 (65s)
+    masked epoch 31/40 loss 0.189109 (95s)
+    masked epoch 40/40 loss 0.158607 (122s)
+  [base-raw] P=100.00 R=70.23 F1=82.51 AUC=95.30 AP=78.92 | point F1=35.11 AUC=88.99
+  [base-norm] P=100.00 R=70.23 F1=82.51 AUC=95.10 AP=78.86 | point F1=33.28 AUC=88.51
+  expl[base-norm]: SHAP=69.3/99.9 IG=67.4/99.9 GradxInput=69.0/99.9 Error=67.7/99.9 Random=41.7/0.0  (HitRate@100 / median deletion@3)
+  [masked-raw] P=100.00 R=70.23 F1=82.51 AUC=95.26 AP=78.89 | point F1=35.11 AUC=88.92
+  [masked-norm] P=99.68 R=70.45 F1=82.56 AUC=94.97 AP=78.46 | point F1=30.07 AUC=88.21
+  expl[masked-norm]: SHAP=68.8/99.6 IG=69.7/99.6 GradxInput=69.8/99.6 Error=73.2/99.6 Random=41.7/0.0  (HitRate@100 / median deletion@3)
+  machine-3-11 done in 4.2 min (total 281.8 min)
+ALL DONE

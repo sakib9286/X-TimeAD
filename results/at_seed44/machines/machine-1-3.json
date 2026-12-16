@@ -1,0 +1,107 @@
+{
+ "machine": "machine-1-3",
+ "seed": 44,
+ "n_test": 23703,
+ "n_windows": 23604,
+ "detection": {
+  "AnomalyTransformer": {
+   "precision": 0.3257339163023111,
+   "recall": 0.5201995012468827,
+   "f1": 0.40061455732667567,
+   "auc": 0.7026103891620548,
+   "ap": 0.254173618618321,
+   "accuracy": 0.8677766480257584,
+   "tn": 19440,
+   "fp": 2159,
+   "fn": 962,
+   "tp": 1043,
+   "threshold": 0.09788893163204193,
+   "pt_precision": 0.1583590648434054,
+   "pt_recall": 0.4394124847001224,
+   "pt_f1": 0.23281452658884566,
+   "pt_auc": 0.7126863488456595,
+   "pt_ap": 0.0959630663683828,
+   "pct999_precision": 1.0,
+   "pct999_recall": 0.04987531172069826,
+   "pct999_f1": 0.09501187648456057,
+   "method": "AnomalyTransformer"
+  }
+ },
+ "train_time_s": {
+  "AnomalyTransformer": 367.99108266830444
+ },
+ "segments": [
+  {
+   "start": 392,
+   "end": 415,
+   "length": 24,
+   "AnomalyTransformer": 0.9583333333333334
+  },
+  {
+   "start": 1257,
+   "end": 1267,
+   "length": 11,
+   "AnomalyTransformer": 0.0
+  },
+  {
+   "start": 4872,
+   "end": 4874,
+   "length": 3,
+   "AnomalyTransformer": 0.0
+  },
+  {
+   "start": 5613,
+   "end": 5660,
+   "length": 48,
+   "AnomalyTransformer": 1.0
+  },
+  {
+   "start": 11310,
+   "end": 11516,
+   "length": 207,
+   "AnomalyTransformer": 0.9468599033816425
+  },
+  {
+   "start": 13350,
+   "end": 13379,
+   "length": 30,
+   "AnomalyTransformer": 0.0
+  },
+  {
+   "start": 13871,
+   "end": 13914,
+   "length": 44,
+   "AnomalyTransformer": 0.6590909090909091
+  },
+  {
+   "start": 16220,
+   "end": 16280,
+   "length": 61,
+   "AnomalyTransformer": 0.0
+  },
+  {
+   "start": 17016,
+   "end": 17240,
+   "length": 225,
+   "AnomalyTransformer": 0.022222222222222223
+  },
+  {
+   "start": 17660,
+   "end": 17715,
+   "length": 56,
+   "AnomalyTransformer": 1.0
+  },
+  {
+   "start": 18460,
+   "end": 18470,
+   "length": 11,
+   "AnomalyTransformer": 0.0
+  },
+  {
+   "start": 22923,
+   "end": 23019,
+   "length": 97,
+   "AnomalyTransformer": 0.5670103092783505
+  }
+ ]
+}

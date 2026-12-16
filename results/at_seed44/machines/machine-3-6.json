@@ -1,0 +1,101 @@
+{
+ "machine": "machine-3-6",
+ "seed": 44,
+ "n_test": 28726,
+ "n_windows": 28627,
+ "detection": {
+  "AnomalyTransformer": {
+   "precision": 0.4180576631259484,
+   "recall": 0.7240473061760841,
+   "f1": 0.53006253006253,
+   "auc": 0.8181480224115212,
+   "ap": 0.5159015777972839,
+   "accuracy": 0.8976141404967338,
+   "tn": 24043,
+   "fp": 2301,
+   "fn": 630,
+   "tp": 1653,
+   "threshold": 0.729219377040863,
+   "pt_precision": 0.2295350360183366,
+   "pt_recall": 0.5871021775544388,
+   "pt_f1": 0.3300376647834275,
+   "pt_auc": 0.7353786402592652,
+   "pt_ap": 0.19525000619043476,
+   "pct999_precision": 0.788135593220339,
+   "pct999_recall": 0.20367936925098554,
+   "pct999_f1": 0.3237034458753916,
+   "method": "AnomalyTransformer"
+  }
+ },
+ "train_time_s": {
+  "AnomalyTransformer": 448.3971674442291
+ },
+ "segments": [
+  {
+   "start": 1187,
+   "end": 1220,
+   "length": 34,
+   "AnomalyTransformer": 0.0
+  },
+  {
+   "start": 8177,
+   "end": 8210,
+   "length": 34,
+   "AnomalyTransformer": 0.7058823529411765
+  },
+  {
+   "start": 10637,
+   "end": 10742,
+   "length": 106,
+   "AnomalyTransformer": 0.7547169811320755
+  },
+  {
+   "start": 15633,
+   "end": 15862,
+   "length": 230,
+   "AnomalyTransformer": 0.5130434782608696
+  },
+  {
+   "start": 16788,
+   "end": 16994,
+   "length": 207,
+   "AnomalyTransformer": 0.5555555555555556
+  },
+  {
+   "start": 18054,
+   "end": 18133,
+   "length": 80,
+   "AnomalyTransformer": 0.95
+  },
+  {
+   "start": 19276,
+   "end": 19499,
+   "length": 224,
+   "AnomalyTransformer": 0.7410714285714286
+  },
+  {
+   "start": 20681,
+   "end": 20864,
+   "length": 184,
+   "AnomalyTransformer": 0.5489130434782609
+  },
+  {
+   "start": 24503,
+   "end": 24505,
+   "length": 3,
+   "AnomalyTransformer": 1.0
+  },
+  {
+   "start": 26138,
+   "end": 26148,
+   "length": 11,
+   "AnomalyTransformer": 0.7272727272727273
+  },
+  {
+   "start": 27877,
+   "end": 27957,
+   "length": 81,
+   "AnomalyTransformer": 0.8148148148148148
+  }
+ ]
+}

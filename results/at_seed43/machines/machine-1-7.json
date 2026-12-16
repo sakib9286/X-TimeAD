@@ -1,0 +1,113 @@
+{
+ "machine": "machine-1-7",
+ "seed": 43,
+ "n_test": 23697,
+ "n_windows": 23598,
+ "detection": {
+  "AnomalyTransformer": {
+   "precision": 0.653101319113107,
+   "recall": 0.6328528691868371,
+   "f1": 0.6428176795580111,
+   "auc": 0.7789395662499727,
+   "ap": 0.5836460215576998,
+   "accuracy": 0.890414441901856,
+   "tn": 18685,
+   "fp": 1236,
+   "fn": 1350,
+   "tp": 2327,
+   "threshold": 0.1898227483034134,
+   "pt_precision": 0.6015857284440039,
+   "pt_recall": 0.5062552126772311,
+   "pt_f1": 0.5498188405797101,
+   "pt_auc": 0.7621903078926947,
+   "pt_ap": 0.36804448103806336,
+   "pct999_precision": 0.0,
+   "pct999_recall": 0.0,
+   "pct999_f1": 0.0,
+   "method": "AnomalyTransformer"
+  }
+ },
+ "train_time_s": {
+  "AnomalyTransformer": 290.70778226852417
+ },
+ "segments": [
+  {
+   "start": 837,
+   "end": 857,
+   "length": 21,
+   "AnomalyTransformer": 0.8571428571428571
+  },
+  {
+   "start": 2959,
+   "end": 4173,
+   "length": 1215,
+   "AnomalyTransformer": 0.8633744855967078
+  },
+  {
+   "start": 5849,
+   "end": 5939,
+   "length": 91,
+   "AnomalyTransformer": 0.978021978021978
+  },
+  {
+   "start": 6031,
+   "end": 6033,
+   "length": 3,
+   "AnomalyTransformer": 0.0
+  },
+  {
+   "start": 7099,
+   "end": 7999,
+   "length": 901,
+   "AnomalyTransformer": 0.3995560488346282
+  },
+  {
+   "start": 8564,
+   "end": 8579,
+   "length": 16,
+   "AnomalyTransformer": 0.8125
+  },
+  {
+   "start": 12359,
+   "end": 12373,
+   "length": 15,
+   "AnomalyTransformer": 0.13333333333333333
+  },
+  {
+   "start": 13799,
+   "end": 13824,
+   "length": 26,
+   "AnomalyTransformer": 0.9230769230769231
+  },
+  {
+   "start": 15239,
+   "end": 15269,
+   "length": 31,
+   "AnomalyTransformer": 0.9354838709677419
+  },
+  {
+   "start": 15960,
+   "end": 15962,
+   "length": 3,
+   "AnomalyTransformer": 0.6666666666666666
+  },
+  {
+   "start": 18109,
+   "end": 18149,
+   "length": 41,
+   "AnomalyTransformer": 0.34146341463414637
+  },
+  {
+   "start": 19442,
+   "end": 19445,
+   "length": 4,
+   "AnomalyTransformer": 1.0
+  },
+  {
+   "start": 19559,
+   "end": 19589,
+   "length": 31,
+   "AnomalyTransformer": 0.0
+  }
+ ]
+}
