@@ -57,6 +57,10 @@ bash run_experiments.sh "$PWD/data/OmniAnomaly/ServerMachineDataset" "$PWD/new_r
 
 The published runs used one NVIDIA H100 (80 GB), Python 3.11.16 and PyTorch 2.8.0 with CUDA 12.8.
 
+## Citation
+
+Mohd Sakib. *X-TimeAD: Code and Results for Explainable Transformer-Based Anomaly Detection in Multivariate Server Time Series*. Zenodo, 2026. <https://doi.org/10.5281/zenodo.25302569>
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE). The Anomaly Transformer code is adapted from its authors' MIT-licensed repository, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
